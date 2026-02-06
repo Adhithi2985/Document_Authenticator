@@ -1,0 +1,13 @@
+{
+    "document_type": "pan",
+    "data": {
+        "issuing_authority": "Income Tax Department",
+        "official_domain": "incometaxindia.gov.in",
+        "pan_format": "5 letters, 4 digits, 1 letter",
+        "suspicious_indicators": [
+            "Incom Tax",
+            "PAN Card Template",
+            "ABCDE1234F"
+        ]
+    }
+}

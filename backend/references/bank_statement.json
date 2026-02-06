@@ -1,0 +1,14 @@
+{
+    "document_type": "bank_statement",
+    "data": {
+        "bank_name": "ICICI Bank",
+        "official_domain": "icicibank.com",
+        "primary_logo_text": "ICICI Bank",
+        "account_number_format": "standard_numeric",
+        "suspicious_indicators": [
+            "123456789012",
+            "icic Bank",
+            "customer.care@cicicbank.com"
+        ]
+    }
+}

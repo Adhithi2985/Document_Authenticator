@@ -1,0 +1,156 @@
+[2026-02-05 17:03:30] --- START ANALYSIS: fake pan.jpg ---
+[2026-02-05 17:03:30] Starting task: metadata
+[2026-02-05 17:03:30] Starting task: logos
+[2026-02-05 17:03:30] Starting task: yolo
+[2026-02-05 17:03:30] Starting task: ela
+[2026-02-05 17:03:30] Starting task: ocr
+[2026-02-05 17:03:30] Finished task: metadata in 0.08s
+[2026-02-05 17:03:30] Finished task: logos in 0.09s
+[2026-02-05 17:03:31] Finished task: ela in 1.04s
+[2026-02-05 17:03:31] Finished task: yolo in 1.20s
+[2026-02-05 17:03:32] Finished task: ocr in 2.26s
+[2026-02-05 17:03:33] --- SUCCESS: fake pan.jpg in 2.32s ---
+[2026-02-06 19:56:13] --- START ANALYSIS: fake pan.jpg ---
+[2026-02-06 19:56:13] Starting task: metadata
+[2026-02-06 19:56:13] Starting task: logos
+[2026-02-06 19:56:13] Starting task: yolo
+[2026-02-06 19:56:13] Starting task: ela
+[2026-02-06 19:56:13] Starting task: ocr
+[2026-02-06 19:56:13] Finished task: metadata in 0.13s
+[2026-02-06 19:56:13] Finished task: logos in 0.13s
+[2026-02-06 19:56:14] Finished task: ela in 0.81s
+[2026-02-06 19:56:16] Finished task: yolo in 3.19s
+[2026-02-06 19:56:16] Finished task: ocr in 3.13s
+[2026-02-06 19:56:16] --- SUCCESS: fake pan.jpg in 3.27s ---
+[2026-02-06 20:21:07] --- START ANALYSIS: org pan.jpg ---
+[2026-02-06 20:21:07] Starting task: metadata
+[2026-02-06 20:21:07] Starting task: logos
+[2026-02-06 20:21:07] Starting task: yolo
+[2026-02-06 20:21:07] Starting task: ela
+[2026-02-06 20:21:07] Starting task: ocr
+[2026-02-06 20:21:07] Finished task: metadata in 0.07s
+[2026-02-06 20:21:07] Finished task: logos in 0.06s
+[2026-02-06 20:21:08] Finished task: ela in 0.46s
+[2026-02-06 20:21:09] Finished task: ocr in 1.50s
+[2026-02-06 20:21:09] Finished task: yolo in 1.68s
+[2026-02-06 20:21:09] --- SUCCESS: org pan.jpg in 1.76s ---
+[2026-02-06 20:22:22] --- START ANALYSIS: no pan.jpg ---
+[2026-02-06 20:22:22] Starting task: metadata
+[2026-02-06 20:22:22] Starting task: logos
+[2026-02-06 20:22:22] Starting task: yolo
+[2026-02-06 20:22:22] Starting task: ela
+[2026-02-06 20:22:22] Starting task: ocr
+[2026-02-06 20:22:22] Finished task: metadata in 0.05s
+[2026-02-06 20:22:22] Finished task: logos in 0.07s
+[2026-02-06 20:22:22] Finished task: ela in 0.33s
+[2026-02-06 20:22:24] Finished task: yolo in 1.90s
+[2026-02-06 20:22:24] Finished task: ocr in 2.28s
+[2026-02-06 20:22:24] --- SUCCESS: no pan.jpg in 2.35s ---
+[2026-02-06 20:24:13] --- START ANALYSIS: Screenshot 2026-02-06 202344.png ---
+[2026-02-06 20:24:13] Starting task: metadata
+[2026-02-06 20:24:13] Starting task: logos
+[2026-02-06 20:24:13] Starting task: yolo
+[2026-02-06 20:24:13] Starting task: ela
+[2026-02-06 20:24:13] Starting task: ocr
+[2026-02-06 20:24:13] Finished task: metadata in 0.05s
+[2026-02-06 20:24:13] Finished task: logos in 0.06s
+[2026-02-06 20:24:14] Finished task: ela in 0.54s
+[2026-02-06 20:24:15] Finished task: ocr in 1.82s
+[2026-02-06 20:24:15] Finished task: yolo in 1.85s
+[2026-02-06 20:24:15] --- SUCCESS: Screenshot 2026-02-06 202344.png in 1.90s ---
+[2026-02-06 20:31:45] --- START ANALYSIS: fake pan.jpg ---
+[2026-02-06 20:31:45] Starting task: metadata
+[2026-02-06 20:31:45] Starting task: logos
+[2026-02-06 20:31:45] Starting task: yolo
+[2026-02-06 20:31:45] Starting task: ela
+[2026-02-06 20:31:45] Starting task: ocr
+[2026-02-06 20:31:45] Finished task: metadata in 0.23s
+[2026-02-06 20:31:45] Finished task: logos in 0.16s
+[2026-02-06 20:31:46] Finished task: ela in 0.98s
+[2026-02-06 20:31:51] Finished task: yolo in 5.50s
+[2026-02-06 20:31:52] Finished task: ocr in 6.40s
+[2026-02-06 20:31:52] --- SUCCESS: fake pan.jpg in 6.68s ---
+[2026-02-06 20:32:24] --- START ANALYSIS: Screenshot 2026-02-06 202344.png ---
+[2026-02-06 20:32:24] Starting task: metadata
+[2026-02-06 20:32:24] Starting task: logos
+[2026-02-06 20:32:24] Starting task: yolo
+[2026-02-06 20:32:24] Starting task: ela
+[2026-02-06 20:32:24] Starting task: ocr
+[2026-02-06 20:32:24] Finished task: metadata in 0.35s
+[2026-02-06 20:32:25] Finished task: logos in 0.38s
+[2026-02-06 20:32:26] Finished task: ela in 1.80s
+[2026-02-06 20:32:29] Finished task: ocr in 4.66s
+[2026-02-06 20:32:30] Finished task: yolo in 5.51s
+[2026-02-06 20:32:30] --- SUCCESS: Screenshot 2026-02-06 202344.png in 5.79s ---
+[2026-02-06 20:33:19] --- START ANALYSIS: org pan.jpg ---
+[2026-02-06 20:33:19] Starting task: metadata
+[2026-02-06 20:33:19] Starting task: logos
+[2026-02-06 20:33:19] Starting task: yolo
+[2026-02-06 20:33:20] Starting task: ela
+[2026-02-06 20:33:20] Starting task: ocr
+[2026-02-06 20:33:20] Finished task: metadata in 0.12s
+[2026-02-06 20:33:20] Finished task: logos in 0.13s
+[2026-02-06 20:33:21] Finished task: ela in 1.14s
+[2026-02-06 20:33:24] Finished task: ocr in 4.37s
+[2026-02-06 20:33:26] Finished task: yolo in 6.29s
+[2026-02-06 20:33:26] --- SUCCESS: org pan.jpg in 6.36s ---
+[2026-02-06 20:41:31] --- START ANALYSIS: fake pan.jpg ---
+[2026-02-06 20:41:31] Starting task: metadata
+[2026-02-06 20:41:31] Starting task: logos
+[2026-02-06 20:41:31] Starting task: yolo
+[2026-02-06 20:41:31] Starting task: ela
+[2026-02-06 20:41:31] Starting task: ocr
+[2026-02-06 20:41:31] Finished task: metadata in 0.09s
+[2026-02-06 20:41:31] Finished task: logos in 0.10s
+[2026-02-06 20:41:33] Finished task: ela in 2.15s
+[2026-02-06 20:41:33] Finished task: yolo in 2.39s
+[2026-02-06 20:41:34] Finished task: ocr in 3.37s
+[2026-02-06 20:41:34] --- SUCCESS: fake pan.jpg in 3.47s ---
+[2026-02-06 20:54:20] --- START ANALYSIS: fake pan.jpg ---
+[2026-02-06 20:54:20] Starting task: metadata
+[2026-02-06 20:54:20] Starting task: logos
+[2026-02-06 20:54:20] Starting task: yolo
+[2026-02-06 20:54:20] Starting task: ela
+[2026-02-06 20:54:20] Starting task: ocr
+[2026-02-06 20:54:20] Finished task: metadata in 0.07s
+[2026-02-06 20:54:20] Finished task: logos in 0.09s
+[2026-02-06 20:54:21] Finished task: ela in 0.78s
+[2026-02-06 20:54:22] Finished task: yolo in 2.03s
+[2026-02-06 20:54:24] Finished task: ocr in 3.14s
+[2026-02-06 20:54:24] --- SUCCESS: fake pan.jpg in 3.23s ---
+[2026-02-06 20:54:42] --- START ANALYSIS: org pan.jpg ---
+[2026-02-06 20:54:42] Starting task: metadata
+[2026-02-06 20:54:42] Starting task: logos
+[2026-02-06 20:54:42] Starting task: yolo
+[2026-02-06 20:54:42] Starting task: ela
+[2026-02-06 20:54:42] Starting task: ocr
+[2026-02-06 20:54:42] Finished task: metadata in 0.04s
+[2026-02-06 20:54:42] Finished task: logos in 0.04s
+[2026-02-06 20:54:44] Finished task: ela in 1.55s
+[2026-02-06 20:54:44] Finished task: yolo in 2.29s
+[2026-02-06 20:54:44] Finished task: ocr in 2.27s
+[2026-02-06 20:54:45] --- SUCCESS: org pan.jpg in 2.33s ---
+[2026-02-06 21:25:18] --- START ANALYSIS: fake pan.jpg ---
+[2026-02-06 21:25:18] Starting task: metadata
+[2026-02-06 21:25:18] Starting task: logos
+[2026-02-06 21:25:18] Starting task: yolo
+[2026-02-06 21:25:18] Starting task: ela
+[2026-02-06 21:25:18] Starting task: ocr
+[2026-02-06 21:25:18] Finished task: metadata in 0.04s
+[2026-02-06 21:25:18] Finished task: logos in 0.05s
+[2026-02-06 21:25:19] Finished task: ela in 1.09s
+[2026-02-06 21:25:19] Finished task: yolo in 1.54s
+[2026-02-06 21:25:20] Finished task: ocr in 2.33s
+[2026-02-06 21:25:20] --- SUCCESS: fake pan.jpg in 2.37s ---
+[2026-02-06 21:28:08] --- START ANALYSIS: fake 1 pan.jpg ---
+[2026-02-06 21:28:08] Starting task: metadata
+[2026-02-06 21:28:08] Starting task: logos
+[2026-02-06 21:28:08] Starting task: yolo
+[2026-02-06 21:28:08] Starting task: ela
+[2026-02-06 21:28:08] Starting task: ocr
+[2026-02-06 21:28:08] Finished task: metadata in 0.02s
+[2026-02-06 21:28:08] Finished task: logos in 0.02s
+[2026-02-06 21:28:08] Finished task: ela in 0.47s
+[2026-02-06 21:28:08] Finished task: yolo in 0.53s
+[2026-02-06 21:28:09] Finished task: ocr in 1.19s
+[2026-02-06 21:28:09] --- SUCCESS: fake 1 pan.jpg in 1.21s ---
