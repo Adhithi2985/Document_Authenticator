@@ -4,164 +4,148 @@ import re
 from .reference_learning_service import get_learned_boilerplate
 from .text_comparison_service import fuzzy_match_text
 
-def verify_document_content(ocr_text: str, detections: list, image_path: str = None, doc_type: str = None, reference_data: dict = None):
+def verify_document_content(ocr_text: str, detections: list, image_path: str = None, doc_type: str = None, reference_data: dict = None, ocr_metadata: dict = None, logo_results: list = None):
     """
     LOCAL AUTHENTICATOR: Performs verification using heuristics, regex, and template matching.
-    NO EXTERNAL API DEPENDENCY.
+    Includes OCR quality checking and visual feature integration.
     """
-    if not ocr_text.strip():
-        return {
-            "document_type": "Unknown",
-            "primary_entity": "N/A",
-            "findings": ["No text detected for verification."],
-            "status": "SUSPICIOUS",
-            "confidence_score": 0,
-            "suspicious_elements": []
-        }
-
-    ocr_lower = ocr_text.lower()
-    findings = ["Verified via Local Heuristic Engine."]
-    suspicious_elements = []
-    confidence = 80 # Base confidence for local detection
-    status = "REAL"
-
-    # 1. Improved Document Type Identification
+    if ocr_metadata is None:
+        ocr_metadata = {"confidence": 50, "text_length": len(ocr_text or ""), "quality": "unknown"}
+    
+    if logo_results is None:
+        logo_results = []
+    
+    # Identifiers
     identified_type = doc_type if doc_type else "other"
     entity = "Unknown"
+    findings = ["Verified via Local Heuristic Engine."]
+    suspicious_elements = []
+    confidence = 100 # Start with perfect score
+    status = "REAL"
+
+    # Add OCR preview to findings for transparency
+    findings.append(f"Technical: OCR captured {len(ocr_text or '')} characters (Confidence: {ocr_metadata.get('confidence', 0):.1f}%)")
+    if ocr_text.strip():
+        findings.append(f"OCR Preview: {ocr_text[:100]}...")
+
+    # Identify type if not already provided
+    ocr_lower = (ocr_text or "").lower()
+    has_photo = any(d['label'] == 'photo' or 'photo' in d['name'].lower() for d in detections)
+    has_signature = any(d['label'] == 'signature' or 'signature' in d['name'].lower() for d in detections)
+    has_boundary = any(d['label'] == 'document_boundary' for d in detections)
 
     if identified_type == "other":
+        # Strategy A: OCR Keywords
         if "income tax" in ocr_lower or "pan card" in ocr_lower or re.search(r"[A-Z]{5}\d{4}[A-Z]", ocr_text):
             identified_type = "pan"
             entity = "Income Tax Department"
+        # Strategy B: Visual Signature (Photo + Signature = Likely PAN in this context)
+        elif has_photo and has_signature:
+            identified_type = "pan"
+            entity = "Income Tax Department (Visual Identification)"
+            findings.append("[INFO] Document visually matches PAN card layout (Photo + Signature detected).")
+        # Strategy C: Shape Fallback (If we see a card shape and nothing else, assume PAN for this sandbox)
+        elif has_boundary and not ocr_text.strip():
+            identified_type = "pan"
+            entity = "Income Tax Department (Assumed via Shape)"
+            findings.append("[INFO] Detected document-like boundary. Attempting PAN-specific analysis on blurred regions.")
+        # Strategy D: Bank keywords
         elif "statement" in ocr_lower or "bank" in ocr_lower or "icici" in ocr_lower:
             identified_type = "bank_statement"
             entity = "Financial Institution"
 
-    # 2. Adaptive Learning for other document types
-    learned_boilerplate = get_learned_boilerplate(identified_type)
-    if learned_boilerplate:
-        findings.append(f"✓ Using {identified_type} dynamic boilerplate learned from reference images.")
-        for required in learned_boilerplate:
-            match = fuzzy_match_text(ocr_text, required, threshold=75)
-            if not match["is_match"]:
-                # Penalize less for learned boilerplate unless it's a critical phrase
-                if any(term in required.lower() for term in ["pan", "bank", "statement", "income", "tax"]):
-                    suspicious_elements.append({
-                        "field": "Required Boilerplate",
-                        "found": "Missing or modified",
-                        "expected": required,
-                        "reason": f"Expected standard text '{required}' not found.",
-                        "confidence_score": 70
-                    })
-                    confidence -= 10
+    # Handle Empty Text
+    if not ocr_text.strip():
+        # If we have a document type (e.g. from YOLO), we proceed to specific validators
+        if identified_type == "other":
+            return {
+                "document_type": "Unknown",
+                "primary_entity": "N/A",
+                "findings": findings + ["No text detected and no document type identified via visual features."],
+                "status": "FAKE",
+                "confidence_score": 0,
+                "suspicious_elements": [{
+                    "field": "Intelligence",
+                    "found": "No readable text",
+                    "expected": "Valid Document",
+                    "reason": "Neither OCR nor Visual Detection found a recognizable document.",
+                    "severity": "critical"
+                }]
+            }
+        else:
+            findings.append("[WARN] OCR provided no text, relying solely on visual detection/layout.")
+            confidence = 30 # Baseline for visual only (increased from 15)
+
+    # 2. Heuristic-Based Verification (Adaptive Learning Disabled)
+    # The system uses static reference rules and dynamic extraction.
+    # No training or learning occurs from user uploads.
 
     # 3. Structural & Forensic Checks (Refined PAN Logic)
     if identified_type == "pan":
-        # A. Alphanumeric Format Check (10 characters: 5L, 4D, 1L)
-        # Note: PAN letters follow specific logic (e.g. 4th char is status), but we focus on format
-        pan_match = re.search(r"([A-Z]{5}\d{4}[A-Z])", ocr_text)
-        if not pan_match:
-            findings.append("✗ PAN: Standard 10-char alphanumeric format not detected.")
-            status = "FAKE"
-            confidence -= 30
+        # Use the new realistic PAN validator
+        from .pan_validator import validate_pan_card
+        from .content_tracker import check_document_uniqueness
+        
+        # Pass visual detections and logo results for holistic verification
+        pan_result = validate_pan_card(
+            ocr_text, 
+            ocr_metadata=ocr_metadata,
+            visual_detections=detections,
+            logo_results=logo_results
+        )
+        
+        # Check for duplicate documents based on extracted content
+        uniqueness = check_document_uniqueness(pan_result['extracted_data'])
+        
+        # Merge results
+        findings.extend(pan_result['findings'])
+        suspicious_elements.extend(pan_result['suspicious_elements'])
+        confidence = pan_result['confidence_score']
+        status = pan_result['status']
+        
+        # Add uniqueness tracking
+        if not uniqueness['is_unique']:
+            findings.insert(0, uniqueness['warning'])
+            findings.insert(1, f"Info: Hash: {uniqueness['hash']} (uploaded {uniqueness['occurrence_count']} times)")
+            # Penalize duplicates but don't force SUSPICIOUS status alone
+            confidence = max(0, confidence - 15)
         else:
-            findings.append(f"✓ Valid Alphanumeric PAN structure: {pan_match.group(1)}")
-
-        # B. Header Check: INCOME TAX DEPARTMENT
-        if "income tax department" not in ocr_lower:
-            findings.append("✗ Header: 'INCOME TAX DEPARTMENT' missing or unreadable.")
-            suspicious_elements.append({"field": "Header", "reason": "Mandatory organization label missing.", "severity": "critical"})
-            status = "FAKE"
-            confidence -= 20
-        else:
-            findings.append("✓ Mandatory header 'INCOME TAX DEPARTMENT' verified.")
-
-        # C. Govt Check: GOVT. OF INDIA
-        if "govt. of india" not in ocr_lower and "govt of india" not in ocr_lower:
-            findings.append("✗ Header: 'GOVT. OF INDIA' missing or unreadable.")
-            status = "FAKE"
-            confidence -= 15
-        else:
-            findings.append("✓ Mandatory header 'GOVT. OF INDIA' verified.")
-
-        # D. Mid-Card Check: Permanent Account Number Card
-        if "permanent account number card" not in ocr_lower:
-            findings.append("✗ Label: 'Permanent Account Number Card' missing or unreadable.")
-            status = "SUSPICIOUS" # Less critical than organization headers
-            confidence -= 10
-        else:
-            findings.append("✓ Middle title 'Permanent Account Number Card' verified.")
-
-        # E. DOB Format: DD/MM/YYYY
-        dob_match = re.search(r"\b\d{2}/\d{2}/\d{4}\b", ocr_text)
-        if not dob_match:
-            findings.append("✗ DOB: Strict DD/MM/YYYY format not found.")
-            status = "SUSPICIOUS"
-            confidence -= 15
-        else:
-            findings.append(f"✓ Valid DOB format detected: {dob_match.group(0)}")
-
-        # F. Element Checks (Emblem & Signature)
-        has_emblem = any("emblem" in d['name'].lower() for d in detections)
-        has_signature = any("signature" in d['name'].lower() for d in detections)
-        has_mistake = any("mistake" in d['name'].lower() for d in detections)
-
-        if not has_emblem:
-            findings.append("✗ Visual: National Emblem not detected.")
-            confidence -= 10
-        if not has_signature:
-            findings.append("✗ Visual: Signature not detected in expected area.")
-            confidence -= 15
-        if has_mistake:
-            findings.append("⚠ FORGERY ALERT: Model detected structural layout mistakes.")
-            status = "FAKE"
-            confidence = min(confidence, 40)
+            findings.insert(1, f"Info: Hash: {uniqueness['hash']} (unique document)")
+        
+        # Add extracted data to entity
+        if pan_result['extracted_data']['name']:
+            entity = pan_result['extracted_data']['name']
+        
+        # Note: We skip the old fuzzy matching logic entirely
+        # The new validator extracts actual content from each document
 
     elif identified_type == "bank_statement":
-        # IFSC Code Check (4 letters, 0, 6 alphanumeric)
+        # IFSC Code Check
         ifsc_match = re.search(r"[A-Z]{4}0[A-Z0-9]{6}", ocr_text)
         if ifsc_match:
-            findings.append(f"✓ Valid IFSC format detected: {ifsc_match.group(0)}")
+            findings.append(f"[PASS] Valid IFSC format detected: {ifsc_match.group(0)}")
         else:
-            findings.append("✗ Bank Statement: Standard 11-character IFSC code not found.")
-            confidence -= 10
+            findings.append("[FAIL] Bank Statement: Standard 11-character IFSC code not found.")
+            confidence -= 20
 
-        # Date format check (common in statements)
-        date_match = re.search(r"\d{2}[-/][A-Za-z0-9]{2,3}[-/]\d{2,4}", ocr_text)
-        if date_match:
-            findings.append(f"✓ Document contains valid transaction dates (e.g., {date_match.group(0)}).")
-        else:
-            findings.append("✗ WARNING: No clear transaction dates found in the statement.")
-            confidence -= 10
-
-    # 4. Fallback Template-Based Comparison
-    # We only do this if we DON'T have learned data or it's specifically required
-    if reference_data and not learned_boilerplate:
-        ref_data = reference_data.get("data", {})
-        for field, expected_value in ref_data.items():
-            if field in ["full_text", "suspicious_indicators", "document_type", "official_domain"]: 
-                continue
-            
-            normalized_expected = " ".join(str(expected_value).lower().split())
-            if normalized_expected in ocr_lower:
-                findings.append(f"✓ Valid {field.replace('_', ' ').title()} matched: {expected_value}")
-            else:
-                status = "FAKE"
-                confidence = max(0, confidence - 20)
-                suspicious_elements.append({
-                    "field": field.replace('_', ' ').title(),
-                    "found": "Mismatched",
-                    "expected": str(expected_value),
-                    "reason": f"Incorrect {field.replace('_', ' ')} for this template.",
-                    "confidence_score": 80
-                })
+    # 4. Final adjustments
+    # (Cleaned up legacy quality warnings)
+        
+    confidence = max(0, min(100, confidence))
+    
+    if confidence > 80:
+        status = "REAL"
+    elif confidence >= 40:
+        status = "SUSPICIOUS"
+    else:
+        status = "FAKE"
 
     return {
         "document_type": identified_type,
         "primary_entity": entity,
         "findings": findings,
-        "status": status if confidence > 40 else "FAKE",
-        "confidence_score": max(0, confidence),
+        "status": status,
+        "confidence_score": confidence,
         "suspicious_elements": suspicious_elements
     }
 

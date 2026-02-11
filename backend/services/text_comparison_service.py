@@ -33,6 +33,7 @@ def fuzzy_match_text(text1: str, text2: str, threshold: float = 80.0) -> Dict:
     return {
         "similarity": best_score,
         "is_match": best_score >= threshold,
+        "matched_text": text1 if best_score >= threshold else None,
         "ratio": ratio,
         "partial_ratio": partial_ratio,
         "token_sort_ratio": token_sort_ratio

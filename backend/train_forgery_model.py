@@ -4,20 +4,19 @@ import os
 def train_model():
     print("Initiating YOLOv8 Forgery Detection Training...")
     
-    # 1. Load a pretrained model (YOLOv8 nano is fastest for this)
+    # 1. Load a pretrained model (YOLOv8 nano is fastest for CPU training)
     model = YOLO('yolov8n.pt') 
     
     # 2. Start Training
-    # Data is defined in data.yaml
-    # We use 30 epochs as a base for good learning without taking hours
+    # Hyper-Turbo: 5 epochs @ 416px for ~45 min completion on CPU
     results = model.train(
         data='backend/data_refined.yaml',
-        epochs=30,
-        imgsz=640,
-        batch=8, # Small batch for desktop stability
+        epochs=5,
+        imgsz=416,
+        batch=8, 
         name='pan_forgery_detection',
-        patience=5, # Early stopping if no improvement
-        augment=True # Enable built-in ultralytics augmentations too
+        patience=2, 
+        augment=True 
     )
     
     print("Training complete!")

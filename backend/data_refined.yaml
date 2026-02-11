@@ -1,5 +1,5 @@
 
 train: dataset/images/train
 val: dataset/images/val
-nc: 5
-names: ['pan_card', 'mistake_header', 'mistake_emblem', 'mistake_signature', 'mistake_format']
+nc: 8
+names: ['pan_card', 'mistake_header', 'mistake_emblem', 'mistake_signature', 'mistake_format', 'signature', 'photo', 'qr_code']

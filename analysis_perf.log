@@ -1,156 +1,916 @@
-[2026-02-05 17:03:30] --- START ANALYSIS: fake pan.jpg ---
-[2026-02-05 17:03:30] Starting task: metadata
-[2026-02-05 17:03:30] Starting task: logos
-[2026-02-05 17:03:30] Starting task: yolo
-[2026-02-05 17:03:30] Starting task: ela
-[2026-02-05 17:03:30] Starting task: ocr
-[2026-02-05 17:03:30] Finished task: metadata in 0.08s
-[2026-02-05 17:03:30] Finished task: logos in 0.09s
-[2026-02-05 17:03:31] Finished task: ela in 1.04s
-[2026-02-05 17:03:31] Finished task: yolo in 1.20s
-[2026-02-05 17:03:32] Finished task: ocr in 2.26s
-[2026-02-05 17:03:33] --- SUCCESS: fake pan.jpg in 2.32s ---
-[2026-02-06 19:56:13] --- START ANALYSIS: fake pan.jpg ---
-[2026-02-06 19:56:13] Starting task: metadata
-[2026-02-06 19:56:13] Starting task: logos
-[2026-02-06 19:56:13] Starting task: yolo
-[2026-02-06 19:56:13] Starting task: ela
-[2026-02-06 19:56:13] Starting task: ocr
-[2026-02-06 19:56:13] Finished task: metadata in 0.13s
-[2026-02-06 19:56:13] Finished task: logos in 0.13s
-[2026-02-06 19:56:14] Finished task: ela in 0.81s
-[2026-02-06 19:56:16] Finished task: yolo in 3.19s
-[2026-02-06 19:56:16] Finished task: ocr in 3.13s
-[2026-02-06 19:56:16] --- SUCCESS: fake pan.jpg in 3.27s ---
-[2026-02-06 20:21:07] --- START ANALYSIS: org pan.jpg ---
-[2026-02-06 20:21:07] Starting task: metadata
-[2026-02-06 20:21:07] Starting task: logos
-[2026-02-06 20:21:07] Starting task: yolo
-[2026-02-06 20:21:07] Starting task: ela
-[2026-02-06 20:21:07] Starting task: ocr
-[2026-02-06 20:21:07] Finished task: metadata in 0.07s
-[2026-02-06 20:21:07] Finished task: logos in 0.06s
-[2026-02-06 20:21:08] Finished task: ela in 0.46s
-[2026-02-06 20:21:09] Finished task: ocr in 1.50s
-[2026-02-06 20:21:09] Finished task: yolo in 1.68s
-[2026-02-06 20:21:09] --- SUCCESS: org pan.jpg in 1.76s ---
-[2026-02-06 20:22:22] --- START ANALYSIS: no pan.jpg ---
-[2026-02-06 20:22:22] Starting task: metadata
-[2026-02-06 20:22:22] Starting task: logos
-[2026-02-06 20:22:22] Starting task: yolo
-[2026-02-06 20:22:22] Starting task: ela
-[2026-02-06 20:22:22] Starting task: ocr
-[2026-02-06 20:22:22] Finished task: metadata in 0.05s
-[2026-02-06 20:22:22] Finished task: logos in 0.07s
-[2026-02-06 20:22:22] Finished task: ela in 0.33s
-[2026-02-06 20:22:24] Finished task: yolo in 1.90s
-[2026-02-06 20:22:24] Finished task: ocr in 2.28s
-[2026-02-06 20:22:24] --- SUCCESS: no pan.jpg in 2.35s ---
-[2026-02-06 20:24:13] --- START ANALYSIS: Screenshot 2026-02-06 202344.png ---
-[2026-02-06 20:24:13] Starting task: metadata
-[2026-02-06 20:24:13] Starting task: logos
-[2026-02-06 20:24:13] Starting task: yolo
-[2026-02-06 20:24:13] Starting task: ela
-[2026-02-06 20:24:13] Starting task: ocr
-[2026-02-06 20:24:13] Finished task: metadata in 0.05s
-[2026-02-06 20:24:13] Finished task: logos in 0.06s
-[2026-02-06 20:24:14] Finished task: ela in 0.54s
-[2026-02-06 20:24:15] Finished task: ocr in 1.82s
-[2026-02-06 20:24:15] Finished task: yolo in 1.85s
-[2026-02-06 20:24:15] --- SUCCESS: Screenshot 2026-02-06 202344.png in 1.90s ---
-[2026-02-06 20:31:45] --- START ANALYSIS: fake pan.jpg ---
-[2026-02-06 20:31:45] Starting task: metadata
-[2026-02-06 20:31:45] Starting task: logos
-[2026-02-06 20:31:45] Starting task: yolo
-[2026-02-06 20:31:45] Starting task: ela
-[2026-02-06 20:31:45] Starting task: ocr
-[2026-02-06 20:31:45] Finished task: metadata in 0.23s
-[2026-02-06 20:31:45] Finished task: logos in 0.16s
-[2026-02-06 20:31:46] Finished task: ela in 0.98s
-[2026-02-06 20:31:51] Finished task: yolo in 5.50s
-[2026-02-06 20:31:52] Finished task: ocr in 6.40s
-[2026-02-06 20:31:52] --- SUCCESS: fake pan.jpg in 6.68s ---
-[2026-02-06 20:32:24] --- START ANALYSIS: Screenshot 2026-02-06 202344.png ---
-[2026-02-06 20:32:24] Starting task: metadata
-[2026-02-06 20:32:24] Starting task: logos
-[2026-02-06 20:32:24] Starting task: yolo
-[2026-02-06 20:32:24] Starting task: ela
-[2026-02-06 20:32:24] Starting task: ocr
-[2026-02-06 20:32:24] Finished task: metadata in 0.35s
-[2026-02-06 20:32:25] Finished task: logos in 0.38s
-[2026-02-06 20:32:26] Finished task: ela in 1.80s
-[2026-02-06 20:32:29] Finished task: ocr in 4.66s
-[2026-02-06 20:32:30] Finished task: yolo in 5.51s
-[2026-02-06 20:32:30] --- SUCCESS: Screenshot 2026-02-06 202344.png in 5.79s ---
-[2026-02-06 20:33:19] --- START ANALYSIS: org pan.jpg ---
-[2026-02-06 20:33:19] Starting task: metadata
-[2026-02-06 20:33:19] Starting task: logos
-[2026-02-06 20:33:19] Starting task: yolo
-[2026-02-06 20:33:20] Starting task: ela
-[2026-02-06 20:33:20] Starting task: ocr
-[2026-02-06 20:33:20] Finished task: metadata in 0.12s
-[2026-02-06 20:33:20] Finished task: logos in 0.13s
-[2026-02-06 20:33:21] Finished task: ela in 1.14s
-[2026-02-06 20:33:24] Finished task: ocr in 4.37s
-[2026-02-06 20:33:26] Finished task: yolo in 6.29s
-[2026-02-06 20:33:26] --- SUCCESS: org pan.jpg in 6.36s ---
-[2026-02-06 20:41:31] --- START ANALYSIS: fake pan.jpg ---
-[2026-02-06 20:41:31] Starting task: metadata
-[2026-02-06 20:41:31] Starting task: logos
-[2026-02-06 20:41:31] Starting task: yolo
-[2026-02-06 20:41:31] Starting task: ela
-[2026-02-06 20:41:31] Starting task: ocr
-[2026-02-06 20:41:31] Finished task: metadata in 0.09s
-[2026-02-06 20:41:31] Finished task: logos in 0.10s
-[2026-02-06 20:41:33] Finished task: ela in 2.15s
-[2026-02-06 20:41:33] Finished task: yolo in 2.39s
-[2026-02-06 20:41:34] Finished task: ocr in 3.37s
-[2026-02-06 20:41:34] --- SUCCESS: fake pan.jpg in 3.47s ---
-[2026-02-06 20:54:20] --- START ANALYSIS: fake pan.jpg ---
-[2026-02-06 20:54:20] Starting task: metadata
-[2026-02-06 20:54:20] Starting task: logos
-[2026-02-06 20:54:20] Starting task: yolo
-[2026-02-06 20:54:20] Starting task: ela
-[2026-02-06 20:54:20] Starting task: ocr
-[2026-02-06 20:54:20] Finished task: metadata in 0.07s
-[2026-02-06 20:54:20] Finished task: logos in 0.09s
-[2026-02-06 20:54:21] Finished task: ela in 0.78s
-[2026-02-06 20:54:22] Finished task: yolo in 2.03s
-[2026-02-06 20:54:24] Finished task: ocr in 3.14s
-[2026-02-06 20:54:24] --- SUCCESS: fake pan.jpg in 3.23s ---
-[2026-02-06 20:54:42] --- START ANALYSIS: org pan.jpg ---
-[2026-02-06 20:54:42] Starting task: metadata
-[2026-02-06 20:54:42] Starting task: logos
-[2026-02-06 20:54:42] Starting task: yolo
-[2026-02-06 20:54:42] Starting task: ela
-[2026-02-06 20:54:42] Starting task: ocr
-[2026-02-06 20:54:42] Finished task: metadata in 0.04s
-[2026-02-06 20:54:42] Finished task: logos in 0.04s
-[2026-02-06 20:54:44] Finished task: ela in 1.55s
-[2026-02-06 20:54:44] Finished task: yolo in 2.29s
-[2026-02-06 20:54:44] Finished task: ocr in 2.27s
-[2026-02-06 20:54:45] --- SUCCESS: org pan.jpg in 2.33s ---
-[2026-02-06 21:25:18] --- START ANALYSIS: fake pan.jpg ---
-[2026-02-06 21:25:18] Starting task: metadata
-[2026-02-06 21:25:18] Starting task: logos
-[2026-02-06 21:25:18] Starting task: yolo
-[2026-02-06 21:25:18] Starting task: ela
-[2026-02-06 21:25:18] Starting task: ocr
-[2026-02-06 21:25:18] Finished task: metadata in 0.04s
-[2026-02-06 21:25:18] Finished task: logos in 0.05s
-[2026-02-06 21:25:19] Finished task: ela in 1.09s
-[2026-02-06 21:25:19] Finished task: yolo in 1.54s
-[2026-02-06 21:25:20] Finished task: ocr in 2.33s
-[2026-02-06 21:25:20] --- SUCCESS: fake pan.jpg in 2.37s ---
-[2026-02-06 21:28:08] --- START ANALYSIS: fake 1 pan.jpg ---
-[2026-02-06 21:28:08] Starting task: metadata
-[2026-02-06 21:28:08] Starting task: logos
-[2026-02-06 21:28:08] Starting task: yolo
-[2026-02-06 21:28:08] Starting task: ela
-[2026-02-06 21:28:08] Starting task: ocr
-[2026-02-06 21:28:08] Finished task: metadata in 0.02s
-[2026-02-06 21:28:08] Finished task: logos in 0.02s
-[2026-02-06 21:28:08] Finished task: ela in 0.47s
-[2026-02-06 21:28:08] Finished task: yolo in 0.53s
-[2026-02-06 21:28:09] Finished task: ocr in 1.19s
-[2026-02-06 21:28:09] --- SUCCESS: fake 1 pan.jpg in 1.21s ---
+[2026-02-10 21:40:12] --- START ANALYSIS: fake 1 pan.jpg ---
+[2026-02-10 21:40:12] Image size (1200, 1600) is good for OCR, no resize needed
+[2026-02-10 21:40:12] Starting task: metadata
+[2026-02-10 21:40:12] Starting task: logos
+[2026-02-10 21:40:12] Starting task: yolo
+[2026-02-10 21:40:12] Starting task: ela
+[2026-02-10 21:40:12] Starting task: ocr
+[2026-02-10 21:40:12] Finished task: metadata in 0.02s
+[2026-02-10 21:40:12] Finished task: logos in 0.07s
+[2026-02-10 21:40:13] Finished task: yolo in 1.43s
+[2026-02-10 21:40:14] Finished task: ela in 1.78s
+[2026-02-10 21:40:22] Finished task: ocr in 10.65s
+[2026-02-10 21:40:22] OCR extracted 290 characters with 70.2% confidence (high quality)
+[2026-02-10 21:40:22] OCR text preview: INCOME TAX DEPARTMENT GOVT. OF INDIA eared char teen ors cy Permanent Account Number Card YS GAUPR2339F =a / Name RENU frat @T ATH | Father's Name OM PARKASH ora at athe / AD. F 27082022 Date of Birth...
+[2026-02-10 21:40:23] --- SUCCESS: fake 1 pan.jpg in 10.70s ---
+[2026-02-10 21:57:57] --- START ANALYSIS: Screenshot 2026-02-05 153507.png ---
+[2026-02-10 21:57:57] Image size (915, 580) is good for OCR, no resize needed
+[2026-02-10 21:57:57] Starting task: metadata
+[2026-02-10 21:57:57] Starting task: logos
+[2026-02-10 21:57:57] Starting task: yolo
+[2026-02-10 21:57:57] Starting task: ela
+[2026-02-10 21:57:57] Starting task: ocr
+[2026-02-10 21:57:57] Finished task: metadata in 0.02s
+[2026-02-10 21:57:57] Finished task: logos in 0.04s
+[2026-02-10 21:57:59] Finished task: ela in 1.32s
+[2026-02-10 21:57:59] Finished task: yolo in 1.43s
+[2026-02-10 21:58:02] Finished task: ocr in 4.52s
+[2026-02-10 21:58:02] OCR extracted 21 characters with 70.3% confidence (high quality)
+[2026-02-10 21:58:02] OCR text preview: awa aa GOVT. OF INDIA...
+[2026-02-10 21:58:02] --- SUCCESS: Screenshot 2026-02-05 153507.png in 4.55s ---
+[2026-02-10 21:58:37] --- START ANALYSIS: org pan1.jpg ---
+[2026-02-10 21:58:37] Image size (1200, 744) is good for OCR, no resize needed
+[2026-02-10 21:58:37] Starting task: metadata
+[2026-02-10 21:58:37] Starting task: logos
+[2026-02-10 21:58:37] Starting task: yolo
+[2026-02-10 21:58:37] Starting task: ela
+[2026-02-10 21:58:37] Starting task: ocr
+[2026-02-10 21:58:37] Finished task: metadata in 0.02s
+[2026-02-10 21:58:37] Finished task: logos in 0.03s
+[2026-02-10 21:58:38] Finished task: yolo in 0.54s
+[2026-02-10 21:58:38] Finished task: ela in 0.93s
+[2026-02-10 21:58:43] Finished task: ocr in 6.16s
+[2026-02-10 21:58:43] OCR extracted 175 characters with 70.7% confidence (high quality)
+[2026-02-10 21:58:43] OCR text preview: sterex feat INCOME TAX DEPARTMENT eared AAT ASAT HTS Permanent Account Num ber Card DAZPG5597N AIA UHL GOVT. OF INDIA PRAGYA KUMAR F fact aT aTH/ Father's Name ihe STGATeP �ee...
+[2026-02-10 21:58:43] --- SUCCESS: org pan1.jpg in 6.19s ---
+[2026-02-10 22:37:55] --- START ANALYSIS: adhi pan.jpeg ---
+[2026-02-10 22:37:55] Original image size: (1373, 877)
+[2026-02-10 22:38:08] --- START ANALYSIS: org pan1.jpg ---
+[2026-02-10 22:38:08] Original image size: (1200, 744)
+[2026-02-10 22:39:43] --- START ANALYSIS: org pan1.jpg ---
+[2026-02-10 22:39:43] Original image size: (1200, 744)
+[2026-02-10 23:21:43] --- START ANALYSIS: org pan1.jpg ---
+[2026-02-10 23:21:43] Original image size: (1200, 744)
+[2026-02-10 23:29:50] --- START ANALYSIS: org pan1.jpg ---
+[2026-02-10 23:29:50] Original image size: (1200, 744)
+[2026-02-10 23:33:27] --- START ANALYSIS: test.png ---
+[2026-02-10 23:33:27] --- CRITICAL FAILURE: cannot identify image file 'C:\\Users\\Adhithi\\.gemini\\antigravity\\scratch\\al-authenticator\\uploads\\8d272b36-c55c-4033-b845-2449a65eaf1f.png' ---
+Traceback (most recent call last):
+  File "C:\Users\Adhithi\.gemini\antigravity\scratch\al-authenticator\backend\routers\documents.py", line 50, in analyze_document
+    with Image.open(file_path) as img:
+         ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Adhithi\AppData\Roaming\Python\Python312\site-packages\PIL\Image.py", line 3536, in open
+    raise UnidentifiedImageError(msg)
+PIL.UnidentifiedImageError: cannot identify image file 'C:\\Users\\Adhithi\\.gemini\\antigravity\\scratch\\al-authenticator\\uploads\\8d272b36-c55c-4033-b845-2449a65eaf1f.png'
+
+[2026-02-10 23:40:44] --- START ANALYSIS: org pan1.jpg ---
+[2026-02-10 23:40:44] Original image size: (1200, 744)
+[2026-02-10 23:40:44] [OK] Image size (1200, 744) is optimal for OCR, no resize needed
+[2026-02-10 23:40:44] Starting task: metadata
+[2026-02-10 23:40:44] Starting task: logos
+[2026-02-10 23:40:44] Starting task: yolo
+[2026-02-10 23:40:44] Starting task: ela
+[2026-02-10 23:40:44] Starting task: ocr
+[2026-02-10 23:40:44] Finished task: metadata in 0.02s
+[2026-02-10 23:40:44] Finished task: logos in 0.03s
+[2026-02-10 23:40:46] Finished task: ela in 1.41s
+[2026-02-10 23:40:46] Finished task: yolo in 1.53s
+[2026-02-10 23:40:52] Finished task: ocr in 7.17s
+[2026-02-10 23:40:52] --- CRITICAL FAILURE: No module named 'backend.routers.ocr_service' ---
+Traceback (most recent call last):
+  File "C:\Users\Adhithi\.gemini\antigravity\scratch\al-authenticator\backend\routers\documents.py", line 128, in analyze_document
+    from .ocr_service import safe_log_text
+ModuleNotFoundError: No module named 'backend.routers.ocr_service'
+
+[2026-02-10 23:41:35] --- START ANALYSIS: test.png ---
+[2026-02-10 23:41:35] --- CRITICAL FAILURE: cannot identify image file 'C:\\Users\\Adhithi\\.gemini\\antigravity\\scratch\\al-authenticator\\uploads\\05b3b248-6d17-47c5-bffc-a164e425eff8.png' ---
+Traceback (most recent call last):
+  File "C:\Users\Adhithi\.gemini\antigravity\scratch\al-authenticator\backend\routers\documents.py", line 50, in analyze_document
+    with Image.open(file_path) as img:
+         ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Adhithi\AppData\Roaming\Python\Python312\site-packages\PIL\Image.py", line 3536, in open
+    raise UnidentifiedImageError(msg)
+PIL.UnidentifiedImageError: cannot identify image file 'C:\\Users\\Adhithi\\.gemini\\antigravity\\scratch\\al-authenticator\\uploads\\05b3b248-6d17-47c5-bffc-a164e425eff8.png'
+
+[2026-02-10 23:42:15] --- START ANALYSIS: org pan1.jpg ---
+[2026-02-10 23:42:15] Original image size: (1200, 744)
+[2026-02-10 23:42:15] [OK] Image size (1200, 744) is optimal for OCR, no resize needed
+[2026-02-10 23:42:15] Starting task: metadata
+[2026-02-10 23:42:15] Starting task: logos
+[2026-02-10 23:42:15] Starting task: yolo
+[2026-02-10 23:42:15] Starting task: ela
+[2026-02-10 23:42:15] Starting task: ocr
+[2026-02-10 23:42:15] Finished task: metadata in 0.03s
+[2026-02-10 23:42:15] Finished task: logos in 0.04s
+[2026-02-10 23:42:17] Finished task: ela in 1.71s
+[2026-02-10 23:42:17] Finished task: yolo in 2.30s
+[2026-02-10 23:42:22] Finished task: ocr in 7.07s
+[2026-02-10 23:42:22] OCR extracted 378 characters with 44.7% confidence (medium quality)
+[2026-02-10 23:42:22] OCR text preview: ga aaa il NS We . . . Ee, \ tie » INCOME TAX DEPARTMENT GOVT. OFINDIA & {_\\ | Permanent Account Number Card oe BS — SSF ~—— DAZPG5597N pee | | GEG ve ee | | ara/ ame aa Bee ce. | | ame . aes pls eee ...
+[2026-02-10 23:42:22] --- SUCCESS: org pan1.jpg in 7.14s ---
+[2026-02-10 23:43:14] --- START ANALYSIS: Screenshot 2026-02-05 153507.png ---
+[2026-02-10 23:43:14] Original image size: (915, 580)
+[2026-02-10 23:43:14] [OK] Image size (915, 580) is optimal for OCR, no resize needed
+[2026-02-10 23:43:14] Starting task: metadata
+[2026-02-10 23:43:14] Starting task: logos
+[2026-02-10 23:43:14] Starting task: yolo
+[2026-02-10 23:43:14] Starting task: ela
+[2026-02-10 23:43:14] Starting task: ocr
+[2026-02-10 23:43:14] Finished task: metadata in 0.06s
+[2026-02-10 23:43:14] Finished task: logos in 0.07s
+[2026-02-10 23:43:14] Finished task: yolo in 0.49s
+[2026-02-10 23:43:15] Finished task: ela in 0.83s
+[2026-02-10 23:43:18] Finished task: ocr in 4.48s
+[2026-02-10 23:43:18] OCR extracted 141 characters with 46.6% confidence (medium quality)
+[2026-02-10 23:43:18] OCR text preview: 7 ARTMENT awa war ~ INCOME TAX DEP, bale Sst fever er NF / Father's Name SEY Gee ee DAYANAND PRASAD on cre aft atts hes anncors Date of Birth...
+[2026-02-10 23:43:18] --- SUCCESS: Screenshot 2026-02-05 153507.png in 4.56s ---
+[2026-02-11 09:52:01] --- START ANALYSIS: org pan1.jpg ---
+[2026-02-11 09:52:01] Original image size: (1200, 744)
+[2026-02-11 09:52:01] [OK] Image size (1200, 744) is optimal for OCR, no resize needed
+[2026-02-11 09:52:01] Starting Pass 1: YOLO Detection for cropping
+[2026-02-11 09:52:02] Document detected at [81.93734741210938, 240.72731018066406, 249.7532196044922, 438.49688720703125]. Cropping...
+[2026-02-11 09:52:02] Saved cropped image for analysis: uploads\crop_ad146e21-6324-4866-9572-3b52092629e6.jpg
+[2026-02-11 09:52:02] Starting task: metadata
+[2026-02-11 09:52:02] Starting task: logos
+[2026-02-11 09:52:02] Starting task: ela
+[2026-02-11 09:52:02] Starting task: ocr
+[2026-02-11 09:52:02] Finished task: metadata in 0.02s
+[2026-02-11 09:52:02] Finished task: logos in 0.03s
+[2026-02-11 09:52:03] Finished task: ela in 0.63s
+[2026-02-11 09:52:04] Finished task: ocr in 1.92s
+[2026-02-11 09:52:04] OCR extracted 12 characters with 31.0% confidence (low quality)
+[2026-02-11 09:52:04] OCR text preview: "oe cole uaa...
+[2026-02-11 09:52:04] --- SUCCESS: org pan1.jpg in 3.62s ---
+[2026-02-11 09:52:26] --- START ANALYSIS: adhi pan.jpeg ---
+[2026-02-11 09:52:26] Original image size: (1373, 877)
+[2026-02-11 09:52:26] [OK] Image size (1373, 877) is optimal for OCR, no resize needed
+[2026-02-11 09:52:26] Starting Pass 1: YOLO Detection for cropping
+[2026-02-11 09:52:26] Document detected at [54.45204544067383, 223.73745727539062, 302.7078552246094, 468.4613952636719]. Cropping...
+[2026-02-11 09:52:26] Saved cropped image for analysis: uploads\crop_f04375ca-d6bf-4ed4-858d-75edd32f82c4.jpeg
+[2026-02-11 09:52:26] Starting task: metadata
+[2026-02-11 09:52:26] Starting task: logos
+[2026-02-11 09:52:26] Starting task: ela
+[2026-02-11 09:52:26] Starting task: ocr
+[2026-02-11 09:52:26] Finished task: metadata in 0.02s
+[2026-02-11 09:52:26] Finished task: logos in 0.02s
+[2026-02-11 09:52:27] Finished task: ela in 0.84s
+[2026-02-11 09:52:29] Finished task: ocr in 2.38s
+[2026-02-11 09:52:29] OCR extracted 27 characters with 30.1% confidence (low quality)
+[2026-02-11 09:52:29] OCR text preview: sie * eee te Ss li +3 até t...
+[2026-02-11 09:52:29] --- SUCCESS: adhi pan.jpeg in 2.82s ---
+[2026-02-11 09:59:23] --- START ANALYSIS: fake pan.jpg ---
+[2026-02-11 09:59:23] Original image size: (750, 750)
+[2026-02-11 09:59:23] [UP] UPSCALED small image from (750, 750) to (800, 800) for better OCR
+[2026-02-11 09:59:23] Starting Pass 1: YOLO Detection for cropping
+[2026-02-11 09:59:24] Finalizing crop area: [41.062782287597656, 313.5462951660156, 152.3000030517578, 431.1421203613281]
+[2026-02-11 09:59:24] Saved cropped image for analysis: uploads\crop_6bb702fc-9a3d-4814-acc8-34b73dd73596.jpg
+[2026-02-11 09:59:24] Starting task: metadata
+[2026-02-11 09:59:24] Starting task: logos
+[2026-02-11 09:59:24] Starting task: ela
+[2026-02-11 09:59:24] Starting task: ocr
+[2026-02-11 09:59:24] Finished task: metadata in 0.03s
+[2026-02-11 09:59:24] Finished task: logos in 0.02s
+[2026-02-11 09:59:24] Finished task: ocr in 0.04s
+[2026-02-11 09:59:25] Finished task: ela in 0.75s
+[2026-02-11 09:59:25] OCR extracted 0 characters with 0.0% confidence (failed quality)
+[2026-02-11 09:59:25] OCR text preview: ...
+[2026-02-11 09:59:25] --- SUCCESS: fake pan.jpg in 2.22s ---
+[2026-02-11 09:59:41] --- START ANALYSIS: org pan1.jpg ---
+[2026-02-11 09:59:41] Original image size: (1200, 744)
+[2026-02-11 09:59:41] [OK] Image size (1200, 744) is optimal for OCR, no resize needed
+[2026-02-11 09:59:41] Starting Pass 1: YOLO Detection for cropping
+[2026-02-11 09:59:42] Finalizing crop area: [81.93734741210938, 240.72731018066406, 249.7532196044922, 438.49688720703125]
+[2026-02-11 09:59:42] Saved cropped image for analysis: uploads\crop_0b0736ae-3a3f-4ad7-9a79-73f42c1a6890.jpg
+[2026-02-11 09:59:42] Starting task: metadata
+[2026-02-11 09:59:42] Starting task: logos
+[2026-02-11 09:59:42] Starting task: ela
+[2026-02-11 09:59:42] Starting task: ocr
+[2026-02-11 09:59:42] Finished task: metadata in 0.02s
+[2026-02-11 09:59:42] Finished task: logos in 0.02s
+[2026-02-11 09:59:42] Finished task: ocr in 0.02s
+[2026-02-11 09:59:42] Finished task: ela in 0.68s
+[2026-02-11 09:59:42] OCR extracted 0 characters with 0.0% confidence (failed quality)
+[2026-02-11 09:59:42] OCR text preview: ...
+[2026-02-11 09:59:43] --- SUCCESS: org pan1.jpg in 1.05s ---
+[2026-02-11 10:01:44] --- START ANALYSIS: fake 1 pan.jpg ---
+[2026-02-11 10:01:44] Original image size: (1200, 1600)
+[2026-02-11 10:01:44] [OK] Image size (1200, 1600) is optimal for OCR, no resize needed
+[2026-02-11 10:01:44] Starting Pass 1: YOLO Detection for cropping
+[2026-02-11 10:01:45] Finalizing crop area: [123.52653503417969, 666.526611328125, 1042.7486572265625, 1243.151123046875]
+[2026-02-11 10:01:45] Saved cropped image for analysis: uploads\crop_d29b920a-ee24-4c27-80b6-ac933d913faa.jpg
+[2026-02-11 10:01:45] Starting task: metadata
+[2026-02-11 10:01:45] Starting task: logos
+[2026-02-11 10:01:45] Starting task: ela
+[2026-02-11 10:01:45] Starting task: ocr
+[2026-02-11 10:01:45] Finished task: metadata in 0.02s
+[2026-02-11 10:01:45] Finished task: logos in 0.03s
+[2026-02-11 10:01:46] Finished task: ela in 1.35s
+[2026-02-11 10:01:54] Finished task: ocr in 9.04s
+[2026-02-11 10:01:54] OCR extracted 979 characters with 19.9% confidence (low quality)
+[2026-02-11 10:01:54] OCR text preview: Hesse a Cas REO fat eh oe ee i eh Aa - or ee ee eS _ ne Ss eee! RG Give oe a oe ee eee id gen Oe oe: Seer es oe (0 fees Sel NEA Sie nes Too DEAS pee. . or Tex eion © a Des ea a Ne OEINE cae ee a 2 Sel...
+[2026-02-11 10:01:54] --- SUCCESS: fake 1 pan.jpg in 10.25s ---
+[2026-02-11 10:02:17] --- START ANALYSIS: adhi pan.jpeg ---
+[2026-02-11 10:02:17] Original image size: (1373, 877)
+[2026-02-11 10:02:17] [OK] Image size (1373, 877) is optimal for OCR, no resize needed
+[2026-02-11 10:02:17] Starting Pass 1: YOLO Detection for cropping
+[2026-02-11 10:02:18] Finalizing crop area: [54.45204544067383, 223.73745727539062, 302.7078552246094, 468.4613952636719]
+[2026-02-11 10:02:18] Saved cropped image for analysis: uploads\crop_fd6b214e-6dc4-47f3-a3ab-962e925a0d84.jpeg
+[2026-02-11 10:02:18] Starting task: metadata
+[2026-02-11 10:02:18] Starting task: logos
+[2026-02-11 10:02:18] Starting task: ela
+[2026-02-11 10:02:18] Starting task: ocr
+[2026-02-11 10:02:18] Finished task: logos in 0.01s
+[2026-02-11 10:02:18] Finished task: metadata in 0.02s
+[2026-02-11 10:02:18] Finished task: ela in 0.91s
+[2026-02-11 10:02:20] Finished task: ocr in 2.36s
+[2026-02-11 10:02:20] OCR extracted 15 characters with 17.6% confidence (low quality)
+[2026-02-11 10:02:20] OCR text preview: ae Pea oe oo oe...
+[2026-02-11 10:02:20] --- SUCCESS: adhi pan.jpeg in 2.83s ---
+[2026-02-11 10:09:54] --- START ANALYSIS: org pan.jpg ---
+[2026-02-11 10:09:54] Original image size: (735, 464)
+[2026-02-11 10:09:54] [UP] UPSCALED small image from (735, 464) to (800, 505) for better OCR
+[2026-02-11 10:09:54] Starting Pass 1: YOLO Detection for cropping
+[2026-02-11 10:09:55] Finalizing crop area: [24.042085647583008, 125.13053894042969, 165.36593627929688, 267.36285400390625]
+[2026-02-11 10:09:55] Saved cropped image for analysis: uploads\crop_60cb7e34-f862-4888-ac61-7c6b14430ad1.jpg
+[2026-02-11 10:09:55] Starting task: metadata
+[2026-02-11 10:09:55] Starting task: logos
+[2026-02-11 10:09:55] Starting task: ela
+[2026-02-11 10:09:55] Starting task: ocr
+[2026-02-11 10:09:55] Finished task: metadata in 0.01s
+[2026-02-11 10:09:55] Finished task: logos in 0.02s
+[2026-02-11 10:09:56] Finished task: ela in 0.60s
+[2026-02-11 10:09:59] Finished task: ocr in 3.93s
+[2026-02-11 10:09:59] OCR extracted 0 characters with 0.0% confidence (failed quality)
+[2026-02-11 10:09:59] OCR text preview: ...
+[2026-02-11 10:09:59] --- SUCCESS: org pan.jpg in 5.12s ---
+[2026-02-11 10:12:21] --- START ANALYSIS: fake 1 pan.jpg ---
+[2026-02-11 10:12:21] Original image size: (1200, 1600)
+[2026-02-11 10:12:21] [OK] Image size (1200, 1600) is optimal for OCR, no resize needed
+[2026-02-11 10:12:21] Starting Pass 1: YOLO Detection for cropping
+[2026-02-11 10:12:22] Finalizing crop area: [123.52653503417969, 666.526611328125, 1042.7486572265625, 1243.151123046875]
+[2026-02-11 10:12:22] Saved cropped image for analysis: uploads\crop_4a9efc87-0f96-4e1a-9cbe-5f0fc13cb602.jpg
+[2026-02-11 10:12:22] Starting task: metadata
+[2026-02-11 10:12:22] Starting task: logos
+[2026-02-11 10:12:22] Starting task: ela
+[2026-02-11 10:12:22] Starting task: ocr
+[2026-02-11 10:12:22] Finished task: metadata in 0.03s
+[2026-02-11 10:12:22] Finished task: logos in 0.04s
+[2026-02-11 10:12:23] Finished task: ela in 1.23s
+[2026-02-11 10:12:36] Finished task: ocr in 13.75s
+[2026-02-11 10:12:36] OCR extracted 0 characters with 0.0% confidence (failed quality)
+[2026-02-11 10:12:36] OCR text preview: ...
+[2026-02-11 10:12:36] --- SUCCESS: fake 1 pan.jpg in 14.98s ---
+[2026-02-11 10:20:22] --- START ANALYSIS: test_1.png ---
+[2026-02-11 10:20:22] Original image size: (800, 500)
+[2026-02-11 10:20:22] [OK] Image size (800, 500) is optimal for OCR, no resize needed
+[2026-02-11 10:20:22] Starting Pass 1: YOLO Detection for cropping
+[2026-02-11 10:20:22] YOLO found no documents. Attempting CV2 contour detection fallback...
+[2026-02-11 10:20:22] Starting task: metadata
+[2026-02-11 10:20:22] Starting task: logos
+[2026-02-11 10:20:22] Starting task: ela
+[2026-02-11 10:20:22] Starting task: ocr
+[2026-02-11 10:20:22] Finished task: metadata in 0.01s
+[2026-02-11 10:20:22] Finished task: logos in 0.02s
+[2026-02-11 10:20:23] Finished task: ela in 0.13s
+[2026-02-11 10:20:28] Finished task: ocr in 5.54s
+[2026-02-11 10:20:28] OCR extracted 145 characters with 93.9% confidence (high quality)
+[2026-02-11 10:20:28] OCR text preview: INCOME TAX DEPARTMENT GOVT. OF INDIA Permanent Account Number ABCDP1234E Name: RAJESH KUMAR Father's Name: SURESH KUMAR Date of Birth: 15/08/1985...
+[2026-02-11 10:20:28] [TYPE] Document identified as PAN via OCR keywords.
+[2026-02-11 10:20:28] --- SUCCESS: test_1.png in 6.40s ---
+[2026-02-11 10:20:30] --- START ANALYSIS: test_2.png ---
+[2026-02-11 10:20:30] Original image size: (800, 500)
+[2026-02-11 10:20:30] [OK] Image size (800, 500) is optimal for OCR, no resize needed
+[2026-02-11 10:20:30] Starting Pass 1: YOLO Detection for cropping
+[2026-02-11 10:20:30] YOLO found no documents. Attempting CV2 contour detection fallback...
+[2026-02-11 10:20:30] Starting task: metadata
+[2026-02-11 10:20:30] Starting task: logos
+[2026-02-11 10:20:30] Starting task: ela
+[2026-02-11 10:20:30] Starting task: ocr
+[2026-02-11 10:20:30] Finished task: metadata in 0.03s
+[2026-02-11 10:20:30] Finished task: logos in 0.02s
+[2026-02-11 10:20:31] Finished task: ela in 0.12s
+[2026-02-11 10:20:36] Finished task: ocr in 6.00s
+[2026-02-11 10:20:36] OCR extracted 146 characters with 94.3% confidence (high quality)
+[2026-02-11 10:20:36] OCR text preview: INCOME TAX DEPARTMENT GOVT. OF INDIA Permanent Account Number XYZC5678M Name: TECH SOLUTIONS PVT LTD. Father's Name: N/A Date of Birth: 01/01/2010...
+[2026-02-11 10:20:36] [TYPE] Document identified as PAN via OCR keywords.
+[2026-02-11 10:20:37] --- SUCCESS: test_2.png in 6.31s ---
+[2026-02-11 10:20:39] --- START ANALYSIS: test_3.png ---
+[2026-02-11 10:20:39] Original image size: (800, 500)
+[2026-02-11 10:20:39] [OK] Image size (800, 500) is optimal for OCR, no resize needed
+[2026-02-11 10:20:39] Starting Pass 1: YOLO Detection for cropping
+[2026-02-11 10:20:39] YOLO found no documents. Attempting CV2 contour detection fallback...
+[2026-02-11 10:20:39] Starting task: metadata
+[2026-02-11 10:20:39] Starting task: logos
+[2026-02-11 10:20:39] Starting task: ela
+[2026-02-11 10:20:39] Starting task: ocr
+[2026-02-11 10:20:39] Finished task: metadata in 0.01s
+[2026-02-11 10:20:39] Finished task: logos in 0.01s
+[2026-02-11 10:20:39] Finished task: ela in 0.12s
+[2026-02-11 10:20:45] Finished task: ocr in 6.09s
+[2026-02-11 10:20:45] OCR extracted 145 characters with 95.5% confidence (high quality)
+[2026-02-11 10:20:45] OCR text preview: INCOME TAX DEPARTMENT GOVT. OF INDIA Permanent Account Number ABCDE1234F Name: SAMPLE NAME Father's Name: SAMPLE FATHER Date of Birth: 01/01/1990...
+[2026-02-11 10:20:45] [TYPE] Document identified as PAN via OCR keywords.
+[2026-02-11 10:20:45] --- SUCCESS: test_3.png in 6.31s ---
+[2026-02-11 10:20:47] --- START ANALYSIS: test_4.png ---
+[2026-02-11 10:20:47] Original image size: (800, 500)
+[2026-02-11 10:20:47] [OK] Image size (800, 500) is optimal for OCR, no resize needed
+[2026-02-11 10:20:47] Starting Pass 1: YOLO Detection for cropping
+[2026-02-11 10:20:47] YOLO found no documents. Attempting CV2 contour detection fallback...
+[2026-02-11 10:20:47] Starting task: metadata
+[2026-02-11 10:20:47] Starting task: logos
+[2026-02-11 10:20:47] Starting task: ela
+[2026-02-11 10:20:47] Starting task: ocr
+[2026-02-11 10:20:47] Finished task: metadata in 0.02s
+[2026-02-11 10:20:47] Finished task: logos in 0.03s
+[2026-02-11 10:20:47] Finished task: ela in 0.15s
+[2026-02-11 10:20:53] Finished task: ocr in 5.42s
+[2026-02-11 10:20:53] OCR extracted 108 characters with 94.0% confidence (high quality)
+[2026-02-11 10:20:53] OCR text preview: Permanent Account Number MNOPF9876K Name: PRIYA SHARMA Father's Name: VIJAY SHARMA Date of Birth: 20/03/1992...
+[2026-02-11 10:20:53] [TYPE] Document identified as PAN via OCR keywords.
+[2026-02-11 10:20:53] --- SUCCESS: test_4.png in 5.65s ---
+[2026-02-11 10:20:55] --- START ANALYSIS: test_5.png ---
+[2026-02-11 10:20:55] Original image size: (800, 500)
+[2026-02-11 10:20:55] [OK] Image size (800, 500) is optimal for OCR, no resize needed
+[2026-02-11 10:20:55] Starting Pass 1: YOLO Detection for cropping
+[2026-02-11 10:20:55] YOLO found no documents. Attempting CV2 contour detection fallback...
+[2026-02-11 10:20:55] Starting task: metadata
+[2026-02-11 10:20:55] Starting task: logos
+[2026-02-11 10:20:55] Starting task: ela
+[2026-02-11 10:20:55] Starting task: ocr
+[2026-02-11 10:20:55] Finished task: metadata in 0.01s
+[2026-02-11 10:20:55] Finished task: logos in 0.03s
+[2026-02-11 10:20:55] Finished task: ela in 0.14s
+[2026-02-11 10:21:02] Finished task: ocr in 6.81s
+[2026-02-11 10:21:02] OCR extracted 141 characters with 95.2% confidence (high quality)
+[2026-02-11 10:21:02] OCR text preview: INCOME TAX DEPARTMENT GOVT. OF INDIA Permanent Account Number ABC123DEFG Name: FAKE USER Father's Name: FAKE FATHER Date of Birth: 99/99/9999...
+[2026-02-11 10:21:02] [TYPE] Document identified as PAN via OCR keywords.
+[2026-02-11 10:21:02] --- SUCCESS: test_5.png in 7.02s ---
+[2026-02-11 10:32:11] --- START ANALYSIS: org pan.jpg ---
+[2026-02-11 10:32:11] Original image size: (735, 464)
+[2026-02-11 10:32:12] [UP] UPSCALED small image from (735, 464) to (800, 505) for better OCR
+[2026-02-11 10:32:12] Starting Pass 1: YOLO Detection for cropping
+[2026-02-11 10:32:13] Finalizing crop area: [24.042085647583008, 125.13053894042969, 165.36593627929688, 267.36285400390625]
+[2026-02-11 10:32:13] Saved cropped image for analysis: uploads\crop_7aee9328-54c3-4168-bdee-1a140210149a.jpg
+[2026-02-11 10:32:13] Starting task: metadata
+[2026-02-11 10:32:13] Starting task: logos
+[2026-02-11 10:32:13] Starting task: ela
+[2026-02-11 10:32:13] Starting task: ocr
+[2026-02-11 10:32:13] Finished task: metadata in 0.03s
+[2026-02-11 10:32:13] Finished task: logos in 0.02s
+[2026-02-11 10:32:14] Finished task: ela in 0.54s
+[2026-02-11 10:32:17] Finished task: ocr in 3.66s
+[2026-02-11 10:32:17] OCR extracted 0 characters with 27.0% confidence (low quality)
+[2026-02-11 10:32:17] OCR text preview: ...
+[2026-02-11 10:32:17] --- SUCCESS: org pan.jpg in 5.10s ---
+[2026-02-11 10:43:28] --- START ANALYSIS v1.3: org pan1.jpg ---
+[2026-02-11 10:43:28] Original image size: (1200, 744)
+[2026-02-11 10:43:28] [OK] Image size (1200, 744) is optimal for OCR, no resize needed
+[2026-02-11 10:43:28] Starting Pass 1: YOLO Detection for cropping
+[2026-02-11 10:43:30] Finalizing crop area: [81.93734741210938, 240.72731018066406, 249.7532196044922, 438.49688720703125]
+[2026-02-11 10:43:30] Saved cropped image for analysis: uploads\crop_2925d8a7-8b54-4094-a240-2fc42ec29d78.jpg
+[2026-02-11 10:43:30] Starting task: metadata
+[2026-02-11 10:43:30] Starting task: logos
+[2026-02-11 10:43:30] Starting task: ela
+[2026-02-11 10:43:30] Starting task: ocr
+[2026-02-11 10:43:30] Finished task: metadata in 0.02s
+[2026-02-11 10:43:30] Finished task: logos in 0.02s
+[2026-02-11 10:43:30] Finished task: ela in 0.62s
+[2026-02-11 10:43:34] Finished task: ocr in 3.88s
+[2026-02-11 10:43:34] OCR extracted 0 characters with 0.0% confidence (failed quality)
+[2026-02-11 10:43:34] OCR text preview: ...
+[2026-02-11 10:43:34] --- SUCCESS: org pan1.jpg in 5.31s ---
+[2026-02-11 10:53:35] --- START ANALYSIS v1.3: org pan.jpg ---
+[2026-02-11 10:53:35] Original image size: (735, 464)
+[2026-02-11 10:53:35] [UP] UPSCALED small image from (735, 464) to (800, 505) for better OCR
+[2026-02-11 10:53:35] Starting Pass 1: YOLO Detection for cropping
+[2026-02-11 10:53:37] Finalizing crop area: [24.042085647583008, 125.13053894042969, 165.36593627929688, 267.36285400390625]
+[2026-02-11 10:53:37] Saved cropped image for analysis: uploads\crop_18c204c9-5cb0-4354-a50f-f00961396829.jpg
+[2026-02-11 10:53:37] Starting task: metadata
+[2026-02-11 10:53:37] Starting task: logos
+[2026-02-11 10:53:37] Starting task: ela
+[2026-02-11 10:53:37] Starting task: ocr
+[2026-02-11 10:53:37] Finished task: metadata in 0.01s
+[2026-02-11 10:53:37] Finished task: logos in 0.01s
+[2026-02-11 10:53:37] Finished task: ela in 0.58s
+[2026-02-11 10:53:41] Finished task: ocr in 4.76s
+[2026-02-11 10:53:41] OCR extracted 1 characters with 27.0% confidence (low quality)
+[2026-02-11 10:53:41] OCR text preview: a...
+[2026-02-11 10:53:41] --- SUCCESS: org pan.jpg in 6.52s ---
+[2026-02-11 10:53:57] --- START ANALYSIS v1.3: fake 1 pan.jpg ---
+[2026-02-11 10:53:57] Original image size: (1200, 1600)
+[2026-02-11 10:53:57] [OK] Image size (1200, 1600) is optimal for OCR, no resize needed
+[2026-02-11 10:53:57] Starting Pass 1: YOLO Detection for cropping
+[2026-02-11 10:53:58] Finalizing crop area: [123.52653503417969, 666.526611328125, 1042.7486572265625, 1243.151123046875]
+[2026-02-11 10:53:58] Saved cropped image for analysis: uploads\crop_3a7c58d0-a479-4048-af5a-5a0d83840010.jpg
+[2026-02-11 10:53:58] Starting task: metadata
+[2026-02-11 10:53:58] Starting task: logos
+[2026-02-11 10:53:58] Starting task: ela
+[2026-02-11 10:53:58] Starting task: ocr
+[2026-02-11 10:53:58] Finished task: metadata in 0.05s
+[2026-02-11 10:53:58] Finished task: logos in 0.03s
+[2026-02-11 10:54:00] Finished task: ela in 1.20s
+[2026-02-11 10:54:13] Finished task: ocr in 14.57s
+[2026-02-11 10:54:13] OCR extracted 246 characters with 65.1% confidence (medium quality)
+[2026-02-11 10:54:13] OCR text preview: FARA UHL - GOVT. OF INDIA — ae a Permanent Account Number Card GAUPR2339F ara / Name RENU fiat @T ATF | Father's Name OM PARKASH ora at athe =a 27082022 Date of Birth it APalaton Digital Signed, cara ...
+[2026-02-11 10:54:13] [TYPE] Document identified as PAN via OCR keywords.
+[2026-02-11 10:54:13] --- SUCCESS: fake 1 pan.jpg in 15.80s ---
+[2026-02-11 10:54:47] --- START ANALYSIS v1.3: adhi pan.jpeg ---
+[2026-02-11 10:54:47] Original image size: (1373, 877)
+[2026-02-11 10:54:47] [OK] Image size (1373, 877) is optimal for OCR, no resize needed
+[2026-02-11 10:54:47] Starting Pass 1: YOLO Detection for cropping
+[2026-02-11 10:54:47] Finalizing crop area: [54.45204544067383, 223.73745727539062, 302.7078552246094, 468.4613952636719]
+[2026-02-11 10:54:47] Saved cropped image for analysis: uploads\crop_686c9238-7e06-49e1-b74d-665080bd7313.jpeg
+[2026-02-11 10:54:47] Starting task: metadata
+[2026-02-11 10:54:47] Starting task: logos
+[2026-02-11 10:54:47] Starting task: ela
+[2026-02-11 10:54:47] Starting task: ocr
+[2026-02-11 10:54:47] Finished task: metadata in 0.05s
+[2026-02-11 10:54:47] Finished task: logos in 0.05s
+[2026-02-11 10:54:48] Finished task: ela in 1.16s
+[2026-02-11 10:54:53] Finished task: ocr in 5.41s
+[2026-02-11 10:54:53] OCR extracted 0 characters with 0.0% confidence (failed quality)
+[2026-02-11 10:54:53] OCR text preview: ...
+[2026-02-11 10:54:53] --- SUCCESS: adhi pan.jpeg in 5.98s ---
+[2026-02-11 10:55:11] --- START ANALYSIS v1.3: fake pan.jpg ---
+[2026-02-11 10:55:12] Original image size: (750, 750)
+[2026-02-11 10:55:12] [UP] UPSCALED small image from (750, 750) to (800, 800) for better OCR
+[2026-02-11 10:55:12] Starting Pass 1: YOLO Detection for cropping
+[2026-02-11 10:55:13] Finalizing crop area: [41.062782287597656, 313.5462951660156, 152.3000030517578, 431.1421203613281]
+[2026-02-11 10:55:13] Saved cropped image for analysis: uploads\crop_40e5d08a-e017-445d-b752-f52c960797e0.jpg
+[2026-02-11 10:55:13] Starting task: metadata
+[2026-02-11 10:55:13] Starting task: logos
+[2026-02-11 10:55:13] Starting task: ela
+[2026-02-11 10:55:13] Starting task: ocr
+[2026-02-11 10:55:13] Finished task: metadata in 0.03s
+[2026-02-11 10:55:13] Finished task: logos in 0.03s
+[2026-02-11 10:55:14] Finished task: ela in 0.72s
+[2026-02-11 10:55:18] Finished task: ocr in 4.96s
+[2026-02-11 10:55:18] OCR extracted 1 characters with 74.0% confidence (high quality)
+[2026-02-11 10:55:18] OCR text preview: 3...
+[2026-02-11 10:55:18] --- SUCCESS: fake pan.jpg in 6.59s ---
+[2026-02-11 11:02:28] --- START ANALYSIS v1.3: adhi pan.jpeg ---
+[2026-02-11 11:02:28] Original image size: (1373, 877)
+[2026-02-11 11:02:28] [OK] Image size (1373, 877) is optimal for OCR, no resize needed
+[2026-02-11 11:02:28] Starting Pass 1: YOLO Detection for cropping
+[2026-02-11 11:02:30] Finalizing crop area: [54.45204544067383, 223.73745727539062, 302.7078552246094, 468.4613952636719]
+[2026-02-11 11:02:30] Saved cropped image for analysis: uploads\crop_dd4300fd-30af-467d-af4d-bb71d7dbe01b.jpeg
+[2026-02-11 11:02:30] Starting task: metadata
+[2026-02-11 11:02:30] Starting task: logos
+[2026-02-11 11:02:30] Starting task: ela
+[2026-02-11 11:02:30] Starting task: ocr
+[2026-02-11 11:02:30] Finished task: metadata in 0.02s
+[2026-02-11 11:02:30] Finished task: logos in 0.02s
+[2026-02-11 11:02:31] Finished task: ela in 0.82s
+[2026-02-11 11:02:34] Finished task: ocr in 4.55s
+[2026-02-11 11:02:34] OCR extracted 0 characters with 0.0% confidence (failed quality)
+[2026-02-11 11:02:34] OCR text preview: ...
+[2026-02-11 11:02:34] --- SUCCESS: adhi pan.jpeg in 6.02s ---
+[2026-02-11 11:10:20] --- START ANALYSIS v1.3: org pan1.jpg ---
+[2026-02-11 11:10:20] Original image size: (1200, 744)
+[2026-02-11 11:10:20] [OK] Image size (1200, 744) is optimal for OCR, no resize needed
+[2026-02-11 11:10:20] Starting Pass 1: YOLO Detection for cropping
+[2026-02-11 11:10:22] Finalizing crop area: [81.93734741210938, 240.72731018066406, 249.7532196044922, 438.49688720703125]
+[2026-02-11 11:10:22] Saved cropped image for analysis: uploads\crop_e95631d0-8e35-4725-bb95-1d2f26fc0864.jpg
+[2026-02-11 11:10:22] Starting task: metadata
+[2026-02-11 11:10:22] Starting task: logos
+[2026-02-11 11:10:22] Starting task: ela
+[2026-02-11 11:10:22] Starting task: ocr
+[2026-02-11 11:10:22] Finished task: metadata in 0.02s
+[2026-02-11 11:10:22] Finished task: logos in 0.02s
+[2026-02-11 11:10:22] Finished task: ela in 0.64s
+[2026-02-11 11:10:28] Finished task: ocr in 6.02s
+[2026-02-11 11:10:28] OCR extracted 0 characters with 0.0% confidence (failed quality)
+[2026-02-11 11:10:28] OCR text preview: ...
+[2026-02-11 11:10:28] --- SUCCESS: org pan1.jpg in 7.55s ---
+[2026-02-11 11:15:20] --- START ANALYSIS v1.3: fake 1 pan.jpg ---
+[2026-02-11 11:15:20] Original image size: (1200, 1600)
+[2026-02-11 11:15:20] [OK] Image size (1200, 1600) is optimal for OCR, no resize needed
+[2026-02-11 11:15:20] Starting Pass 1: YOLO Detection for cropping
+[2026-02-11 11:15:22] Finalizing crop area: [123.52653503417969, 666.526611328125, 1042.7486572265625, 1243.151123046875]
+[2026-02-11 11:15:22] Saved cropped image for analysis: uploads\crop_567c5c0d-6eb0-4305-9bea-9138e0874c95.jpg
+[2026-02-11 11:15:22] Starting task: metadata
+[2026-02-11 11:15:22] Starting task: logos
+[2026-02-11 11:15:22] Starting task: ela
+[2026-02-11 11:15:22] Starting task: ocr
+[2026-02-11 11:15:22] Finished task: metadata in 0.04s
+[2026-02-11 11:15:22] Finished task: logos in 0.04s
+[2026-02-11 11:15:23] Finished task: ela in 1.09s
+[2026-02-11 11:15:49] Finished task: ocr in 26.83s
+[2026-02-11 11:15:49] OCR extracted 2781 characters with 72.0% confidence (high quality)
+[2026-02-11 11:15:49] OCR text preview: Set seater faant FARA UTS INCOME TAX DEPARTMENT . GOVT. OF INDIA eared thar ton ers — tay Permanent Account Number Card GAUPR2339F a ama / Name xe RENU faa @T TH | Father's Name pia OM PARKASH ora ot ...
+[2026-02-11 11:15:49] [TYPE] Document identified as PAN via OCR keywords.
+[2026-02-11 11:15:49] --- SUCCESS: fake 1 pan.jpg in 28.34s ---
+[2026-02-11 11:21:07] --- START ANALYSIS v1.3: org pan1.jpg ---
+[2026-02-11 11:21:07] Original image size: (1200, 744)
+[2026-02-11 11:21:07] [OK] Image size (1200, 744) is optimal for OCR, no resize needed
+[2026-02-11 11:21:08] Starting Pass 1: YOLO Detection for cropping
+[2026-02-11 11:21:08] Finalizing crop area: [81.93734741210938, 240.72731018066406, 249.7532196044922, 438.49688720703125]
+[2026-02-11 11:21:08] Saved cropped image for analysis: uploads\crop_68b0d395-2fd2-4f58-99ed-d1b7a19d8e40.jpg
+[2026-02-11 11:21:08] Starting task: metadata
+[2026-02-11 11:21:08] Starting task: logos
+[2026-02-11 11:21:08] Starting task: ela
+[2026-02-11 11:21:08] Starting task: ocr
+[2026-02-11 11:21:08] Finished task: metadata in 0.01s
+[2026-02-11 11:21:08] Finished task: logos in 0.02s
+[2026-02-11 11:21:09] Finished task: ela in 0.92s
+[2026-02-11 11:21:17] Finished task: ocr in 9.12s
+[2026-02-11 11:21:17] OCR extracted 141 characters with 38.5% confidence (medium quality)
+[2026-02-11 11:21:17] OCR text preview: * rrr / Name | Greedy Pool: Faayeee rrur/ “Siem peer Pree LALA Neon rine Name cat rrr AGE Wee eee Hee bee ri ee rt xy ie Ga a = * / f _ \ i x...
+[2026-02-11 11:21:17] --- SUCCESS: org pan1.jpg in 9.75s ---
+[2026-02-11 11:22:31] --- START ANALYSIS v1.3: adhi pan.jpeg ---
+[2026-02-11 11:22:31] Original image size: (1373, 877)
+[2026-02-11 11:22:31] [OK] Image size (1373, 877) is optimal for OCR, no resize needed
+[2026-02-11 11:22:31] Starting Pass 1: YOLO Detection for cropping
+[2026-02-11 11:22:32] Finalizing crop area: [54.45204544067383, 223.73745727539062, 302.7078552246094, 468.4613952636719]
+[2026-02-11 11:22:32] Saved cropped image for analysis: uploads\crop_96084cc2-f921-4a19-8ebc-f7d73bcbecb6.jpeg
+[2026-02-11 11:22:32] Starting task: metadata
+[2026-02-11 11:22:32] Starting task: logos
+[2026-02-11 11:22:32] Starting task: ela
+[2026-02-11 11:22:32] Starting task: ocr
+[2026-02-11 11:22:32] Finished task: metadata in 0.03s
+[2026-02-11 11:22:32] Finished task: logos in 0.02s
+[2026-02-11 11:22:33] Finished task: ela in 0.97s
+[2026-02-11 11:22:42] Finished task: ocr in 9.73s
+[2026-02-11 11:22:42] OCR extracted 251 characters with 21.8% confidence (low quality)
+[2026-02-11 11:22:42] OCR text preview: nese be "9 KG | Greedy Pool: “eager Rees? lees Seay nese Stee rete poNt Name eae ies one vet Bee Bae aes its fe’ aoe =r) AEA SY ee ea oe fs me +g Pe be oo eg ~~ “y ye na a4 KG —— ae kh +4 "9 et gp as ...
+[2026-02-11 11:22:42] --- SUCCESS: adhi pan.jpeg in 10.42s ---
+[2026-02-11 11:22:59] --- START ANALYSIS v1.3: fake pan.jpg ---
+[2026-02-11 11:22:59] Original image size: (750, 750)
+[2026-02-11 11:22:59] [UP] UPSCALED small image from (750, 750) to (800, 800) for better OCR
+[2026-02-11 11:22:59] Starting Pass 1: YOLO Detection for cropping
+[2026-02-11 11:23:00] Finalizing crop area: [41.062782287597656, 313.5462951660156, 152.3000030517578, 431.1421203613281]
+[2026-02-11 11:23:00] Saved cropped image for analysis: uploads\crop_b0354a7a-86aa-4c84-b412-a263899f779d.jpg
+[2026-02-11 11:23:00] Starting task: metadata
+[2026-02-11 11:23:00] Starting task: logos
+[2026-02-11 11:23:00] Starting task: ela
+[2026-02-11 11:23:00] Starting task: ocr
+[2026-02-11 11:23:00] Finished task: metadata in 0.02s
+[2026-02-11 11:23:00] Finished task: logos in 0.01s
+[2026-02-11 11:23:01] Finished task: ela in 0.72s
+[2026-02-11 11:23:10] Finished task: ocr in 10.23s
+[2026-02-11 11:23:10] OCR extracted 112 characters with 60.8% confidence (medium quality)
+[2026-02-11 11:23:10] OCR text preview: uzuro / Name 2. | Greedy Pool: uzuro z=ru rere zruo Name =am rie ee t- Pe Zr be 9. ES Ss 8. am 2. {| a = 5 / 1 i...
+[2026-02-11 11:23:10] --- SUCCESS: fake pan.jpg in 11.39s ---
+[2026-02-11 11:26:04] --- START ANALYSIS v1.3: Screenshot 2026-02-05 153507.png ---
+[2026-02-11 11:26:04] Original image size: (915, 580)
+[2026-02-11 11:26:04] [OK] Image size (915, 580) is optimal for OCR, no resize needed
+[2026-02-11 11:26:04] Starting Pass 1: YOLO Detection for cropping
+[2026-02-11 11:26:04] Finalizing crop area: [44.443023681640625, 138.32008361816406, 203.96127319335938, 293.7728576660156]
+[2026-02-11 11:26:04] Saved cropped image for analysis: uploads\crop_9c14d9c3-5770-4ccf-943a-e30b69b42dac.png
+[2026-02-11 11:26:04] Starting task: metadata
+[2026-02-11 11:26:04] Starting task: logos
+[2026-02-11 11:26:04] Starting task: ela
+[2026-02-11 11:26:04] Starting task: ocr
+[2026-02-11 11:26:04] Finished task: metadata in 0.01s
+[2026-02-11 11:26:04] Finished task: logos in 0.01s
+[2026-02-11 11:26:05] Finished task: ela in 0.98s
+[2026-02-11 11:26:14] Finished task: ocr in 9.50s
+[2026-02-11 11:26:14] OCR extracted 163 characters with 66.5% confidence (medium quality)
+[2026-02-11 11:26:14] OCR text preview: wy | Greedy Pool: Strrerey Neme ain} prea Name ara iy) amt aru eas eco eam Ny, sob 2, ts me TE =u at LS es ES en ae ed ah dl S| ql wy ad aa = - ~ / 2 y | _ \ 1 I q...
+[2026-02-11 11:26:14] --- SUCCESS: Screenshot 2026-02-05 153507.png in 9.93s ---
+[2026-02-11 11:29:44] --- START ANALYSIS v1.3: fake pan 2.png ---
+[2026-02-11 11:29:44] Original image size: (431, 252)
+[2026-02-11 11:29:45] [UP] UPSCALED small image from (431, 252) to (800, 467) for better OCR
+[2026-02-11 11:29:45] Starting Pass 1: YOLO Detection for cropping
+[2026-02-11 11:29:45] Finalizing crop area: [6.01043701171875, 0.0, 796.4227294921875, 452.10052490234375]
+[2026-02-11 11:29:45] Document takes up 95.6% of image. Skipping crop to avoid clipping.
+[2026-02-11 11:29:45] Starting task: metadata
+[2026-02-11 11:29:45] Starting task: logos
+[2026-02-11 11:29:45] Starting task: ela
+[2026-02-11 11:29:45] Starting task: ocr
+[2026-02-11 11:29:45] Finished task: metadata in 0.02s
+[2026-02-11 11:29:45] Finished task: logos in 0.02s
+[2026-02-11 11:29:46] Finished task: ela in 0.61s
+[2026-02-11 11:30:02] Finished task: ocr in 17.08s
+[2026-02-11 11:30:02] OCR extracted 1638 characters with 67.9% confidence (medium quality)
+[2026-02-11 11:30:02] OCR text preview: SsTaez tears Ra wer INCOME TAX DEPARTMENT Sei GOVT. OF INDIA > Permanent Account Number Card hae PRNPS6634F ATA / Name TANVI SHARMA frat a1 ATH / Father's Name : JWALA PRASAD SHARMA : 31082022 wen ht ...
+[2026-02-11 11:30:02] [TYPE] Document identified as PAN via OCR keywords.
+[2026-02-11 11:30:02] --- SUCCESS: fake pan 2.png in 17.45s ---
+[2026-02-11 11:31:07] --- START ANALYSIS v1.3: adhi pan.jpeg ---
+[2026-02-11 11:31:07] Original image size: (1373, 877)
+[2026-02-11 11:31:07] [OK] Image size (1373, 877) is optimal for OCR, no resize needed
+[2026-02-11 11:31:07] Starting Pass 1: YOLO Detection for cropping
+[2026-02-11 11:31:07] Finalizing crop area: [54.45204544067383, 223.73745727539062, 302.7078552246094, 468.4613952636719]
+[2026-02-11 11:31:07] Saved cropped image for analysis: uploads\crop_ef966311-d62e-4931-8377-fa2800e12a35.jpeg
+[2026-02-11 11:31:07] Starting task: metadata
+[2026-02-11 11:31:07] Starting task: logos
+[2026-02-11 11:31:07] Starting task: ela
+[2026-02-11 11:31:07] Starting task: ocr
+[2026-02-11 11:31:07] Finished task: metadata in 0.02s
+[2026-02-11 11:31:07] Finished task: logos in 0.02s
+[2026-02-11 11:31:08] Finished task: ela in 1.00s
+[2026-02-11 11:31:18] Finished task: ocr in 10.25s
+[2026-02-11 11:31:18] OCR extracted 251 characters with 21.8% confidence (low quality)
+[2026-02-11 11:31:18] OCR text preview: nese be "9 KG | Greedy Pool: “eager Rees? lees Seay nese Stee rete poNt Name eae ies one vet Bee Bae aes its fe’ aoe =r) AEA SY ee ea oe fs me +g Pe be oo eg ~~ “y ye na a4 KG —— ae kh +4 "9 et gp as ...
+[2026-02-11 11:31:18] --- SUCCESS: adhi pan.jpeg in 10.92s ---
+[2026-02-11 11:33:54] --- START ANALYSIS v1.3: fake pan 3.jpeg ---
+[2026-02-11 11:33:54] Original image size: (556, 353)
+[2026-02-11 11:33:54] [UP] UPSCALED small image from (556, 353) to (800, 507) for better OCR
+[2026-02-11 11:33:54] Starting Pass 1: YOLO Detection for cropping
+[2026-02-11 11:33:54] Finalizing crop area: [578.0643310546875, 313.97967529296875, 798.1453857421875, 506.8095703125]
+[2026-02-11 11:33:54] Saved cropped image for analysis: uploads\crop_a09fb6a3-5b63-49ad-9159-8326c489d2de.jpeg
+[2026-02-11 11:33:54] Starting task: metadata
+[2026-02-11 11:33:54] Starting task: logos
+[2026-02-11 11:33:54] Starting task: ela
+[2026-02-11 11:33:54] Starting task: ocr
+[2026-02-11 11:33:54] Finished task: metadata in 0.03s
+[2026-02-11 11:33:54] Finished task: logos in 0.03s
+[2026-02-11 11:33:55] Finished task: ela in 0.58s
+[2026-02-11 11:34:03] Finished task: ocr in 9.09s
+[2026-02-11 11:34:03] OCR extracted 0 characters with 0.0% confidence (failed quality)
+[2026-02-11 11:34:03] OCR text preview: ...
+[2026-02-11 11:34:03] --- SUCCESS: fake pan 3.jpeg in 9.51s ---
+[2026-02-11 11:36:43] --- START ANALYSIS v1.3: fake pan 4.jpeg ---
+[2026-02-11 11:36:43] Original image size: (1166, 750)
+[2026-02-11 11:36:43] [OK] Image size (1166, 750) is optimal for OCR, no resize needed
+[2026-02-11 11:36:43] Starting Pass 1: YOLO Detection for cropping
+[2026-02-11 11:36:43] Finalizing crop area: [58.48383331298828, 196.74755859375, 257.5534362792969, 402.2065734863281]
+[2026-02-11 11:36:43] Saved cropped image for analysis: uploads\crop_c7c14e73-f5e6-477a-ab85-8ed8b13cb59e.jpeg
+[2026-02-11 11:36:43] Starting task: metadata
+[2026-02-11 11:36:43] Starting task: logos
+[2026-02-11 11:36:43] Starting task: ela
+[2026-02-11 11:36:43] Starting task: ocr
+[2026-02-11 11:36:43] Finished task: metadata in 0.02s
+[2026-02-11 11:36:43] Finished task: logos in 0.02s
+[2026-02-11 11:36:44] Finished task: ela in 0.79s
+[2026-02-11 11:36:53] Finished task: ocr in 9.49s
+[2026-02-11 11:36:53] OCR extracted 211 characters with 45.0% confidence (medium quality)
+[2026-02-11 11:36:53] OCR text preview: me Cr —Trr Alama | Greedy Pool: —3a7T1y Alomoa ANiama —=rTrr Alama Ajama sa707 Aiamo —=ro —Trr ais Sr’ uel eee EUR ‘es bie EN ee Te me Se Pe Ge os ck iy Ke 2a or re ae Cr ai <n se ro e™ Po BI 3 & — | ...
+[2026-02-11 11:36:53] --- SUCCESS: fake pan 4.jpeg in 9.81s ---
+[2026-02-11 11:39:27] --- START ANALYSIS v1.3: org aadhaar.jpg ---
+[2026-02-11 11:39:27] Original image size: (563, 430)
+[2026-02-11 11:39:27] [UP] UPSCALED small image from (563, 430) to (800, 611) for better OCR
+[2026-02-11 11:39:27] Starting Pass 1: YOLO Detection for cropping
+[2026-02-11 11:39:27] Finalizing crop area: [24.33422088623047, 213.8925018310547, 195.765380859375, 425.6129455566406]
+[2026-02-11 11:39:27] Saved cropped image for analysis: uploads\crop_dce7d885-36f9-4a0b-91b3-de61cf779ff3.jpg
+[2026-02-11 11:39:27] Starting task: metadata
+[2026-02-11 11:39:27] Starting task: logos
+[2026-02-11 11:39:27] Starting task: ela
+[2026-02-11 11:39:27] Starting task: ocr
+[2026-02-11 11:39:27] Finished task: metadata in 0.01s
+[2026-02-11 11:39:27] Finished task: logos in 0.01s
+[2026-02-11 11:39:28] Finished task: ela in 0.24s
+[2026-02-11 11:39:36] Finished task: ocr in 8.59s
+[2026-02-11 11:39:36] OCR extracted 44 characters with 61.0% confidence (medium quality)
+[2026-02-11 11:39:36] OCR text preview: fi | Greedy Pool: ee: fi. il —_ fi If AA a A...
+[2026-02-11 11:39:36] --- SUCCESS: org aadhaar.jpg in 9.08s ---
+[2026-02-11 11:40:23] --- START ANALYSIS v1.3: fake pan 5.jpeg ---
+[2026-02-11 11:40:23] Original image size: (1061, 685)
+[2026-02-11 11:40:23] [OK] Image size (1061, 685) is optimal for OCR, no resize needed
+[2026-02-11 11:40:23] Starting Pass 1: YOLO Detection for cropping
+[2026-02-11 11:40:23] Finalizing crop area: [6.911127090454102, 0.0, 1058.3193359375, 681.3131713867188]
+[2026-02-11 11:40:23] Document takes up 98.6% of image. Skipping crop to avoid clipping.
+[2026-02-11 11:40:23] Starting task: metadata
+[2026-02-11 11:40:23] Starting task: logos
+[2026-02-11 11:40:23] Starting task: ela
+[2026-02-11 11:40:23] Starting task: ocr
+[2026-02-11 11:40:23] Finished task: metadata in 0.01s
+[2026-02-11 11:40:23] Finished task: logos in 0.01s
+[2026-02-11 11:40:24] Finished task: ela in 0.90s
+[2026-02-11 11:40:46] Finished task: ocr in 22.18s
+[2026-02-11 11:40:46] OCR extracted 1370 characters with 84.6% confidence (high quality)
+[2026-02-11 11:40:46] OCR text preview: joer Tot INCOME TAX DEPARTMENT KUBERAN AYYAKKAN RAHUL VERMA 06/05/1983 Permanent Account Number BDPPK8568N Signature | Greedy Pool: TNOOMETAXDEMRTMENT ripepentiatai BDPPKS8568N BDPPKS568N “TNCOMETAX g...
+[2026-02-11 11:40:46] [TYPE] Document identified as PAN via OCR keywords.
+[2026-02-11 11:40:46] --- SUCCESS: fake pan 5.jpeg in 22.72s ---
+[2026-02-11 11:43:37] --- START ANALYSIS v1.3: fake pan 6.jpeg ---
+[2026-02-11 11:43:37] Original image size: (1200, 749)
+[2026-02-11 11:43:37] [OK] Image size (1200, 749) is optimal for OCR, no resize needed
+[2026-02-11 11:43:37] Starting Pass 1: YOLO Detection for cropping
+[2026-02-11 11:43:37] YOLO found no documents. Attempting CV2 contour detection fallback...
+[2026-02-11 11:43:37] Starting task: metadata
+[2026-02-11 11:43:37] Starting task: logos
+[2026-02-11 11:43:37] Starting task: ela
+[2026-02-11 11:43:37] Starting task: ocr
+[2026-02-11 11:43:37] Finished task: metadata in 0.01s
+[2026-02-11 11:43:37] Finished task: logos in 0.01s
+[2026-02-11 11:43:38] Finished task: ela in 0.63s
+[2026-02-11 11:44:00] Finished task: ocr in 22.54s
+[2026-02-11 11:44:00] OCR extracted 1369 characters with 80.0% confidence (high quality)
+[2026-02-11 11:44:00] OCR text preview: GOVT. OF INDIA INCOME TAX DEPARTMENT PRITHWISH SHIL DWH RAJESH KUMAR 01/01/1991 Permanent Account Number ERVPS3631H Pirtergh Shik Signature 19022018 | Greedy Pool: TAXDEPARTMENT faaisineet Pritlengh, ...
+[2026-02-11 11:44:00] [TYPE] Document identified as PAN via OCR keywords.
+[2026-02-11 11:44:00] --- SUCCESS: fake pan 6.jpeg in 22.89s ---
+[2026-02-11 11:44:53] --- START ANALYSIS v1.3: org pan 2.jpeg ---
+[2026-02-11 11:44:53] Original image size: (1069, 656)
+[2026-02-11 11:44:53] [OK] Image size (1069, 656) is optimal for OCR, no resize needed
+[2026-02-11 11:44:53] Starting Pass 1: YOLO Detection for cropping
+[2026-02-11 11:44:54] Finalizing crop area: [812.0293579101562, 428.44970703125, 1014.629150390625, 614.5355224609375]
+[2026-02-11 11:44:54] Saved cropped image for analysis: uploads\crop_e3c8e421-b163-4405-a5ac-9acdbd60a89e.jpeg
+[2026-02-11 11:44:54] Starting task: metadata
+[2026-02-11 11:44:54] Starting task: logos
+[2026-02-11 11:44:54] Starting task: ela
+[2026-02-11 11:44:54] Starting task: ocr
+[2026-02-11 11:44:54] Finished task: metadata in 0.19s
+[2026-02-11 11:44:54] Finished task: logos in 0.17s
+[2026-02-11 11:44:55] Finished task: ela in 1.14s
+[2026-02-11 11:45:04] Finished task: ocr in 9.59s
+[2026-02-11 11:45:04] OCR extracted 143 characters with 52.2% confidence (medium quality)
+[2026-02-11 11:45:04] OCR text preview: a ~| Explore (Si | Greedy Pool: Explore (Si ~~~ (6; (6: =~. ~-! ale ee ea oe ~| oa ~~ CZ ie ae eS Be an C2 (S OO tx .- ad a G = ! - ~ e — | . :...
+[2026-02-11 11:45:04] --- SUCCESS: org pan 2.jpeg in 10.50s ---
+[2026-02-11 15:49:43] --- START ANALYSIS v1.3: fake pan 6.jpeg ---
+[2026-02-11 15:49:43] Original image size: (1200, 749)
+[2026-02-11 15:49:43] [OK] Image size (1200, 749) is optimal for OCR, no resize needed
+[2026-02-11 15:49:43] Starting Pass 1: YOLO Detection for cropping
+[2026-02-11 15:49:46] YOLO found no documents. Attempting CV2 contour detection fallback...
+[2026-02-11 15:49:47] Starting task: metadata
+[2026-02-11 15:49:47] Starting task: logos
+[2026-02-11 15:49:47] Starting task: ela
+[2026-02-11 15:49:47] Starting task: ocr
+[2026-02-11 15:49:47] Finished task: metadata in 0.03s
+[2026-02-11 15:49:47] Finished task: logos in 0.04s
+[2026-02-11 15:49:48] Finished task: ela in 1.01s
+[2026-02-11 15:50:25] Finished task: ocr in 37.99s
+[2026-02-11 15:50:25] OCR extracted 1369 characters with 80.0% confidence (high quality)
+[2026-02-11 15:50:25] OCR text preview: GOVT. OF INDIA INCOME TAX DEPARTMENT PRITHWISH SHIL DWH RAJESH KUMAR 01/01/1991 Permanent Account Number ERVPS3631H Pirtergh Shik Signature 19022018 | Greedy Pool: TAXDEPARTMENT Pritlengh, 01/01/1991 ...
+[2026-02-11 15:50:25] [TYPE] Document identified as PAN via OCR keywords.
+[2026-02-11 15:50:25] --- SUCCESS: fake pan 6.jpeg in 41.76s ---
+[2026-02-11 15:51:27] --- START ANALYSIS v1.3: fake pan 2.png ---
+[2026-02-11 15:51:27] Original image size: (431, 252)
+[2026-02-11 15:51:28] [UP] UPSCALED small image from (431, 252) to (800, 467) for better OCR
+[2026-02-11 15:51:28] Starting Pass 1: YOLO Detection for cropping
+[2026-02-11 15:51:29] Finalizing crop area: [6.01043701171875, 0.0, 796.4227294921875, 452.10052490234375]
+[2026-02-11 15:51:29] Document takes up 95.6% of image. Skipping crop to avoid clipping.
+[2026-02-11 15:51:29] Starting task: metadata
+[2026-02-11 15:51:29] Starting task: logos
+[2026-02-11 15:51:29] Starting task: ela
+[2026-02-11 15:51:29] Starting task: ocr
+[2026-02-11 15:51:29] Finished task: metadata in 0.04s
+[2026-02-11 15:51:29] Finished task: logos in 0.05s
+[2026-02-11 15:51:30] Finished task: ela in 0.73s
+[2026-02-11 15:51:47] Finished task: ocr in 18.42s
+[2026-02-11 15:51:47] OCR extracted 1638 characters with 67.9% confidence (medium quality)
+[2026-02-11 15:51:47] OCR text preview: SsTaez tears Ra wer INCOME TAX DEPARTMENT Sei GOVT. OF INDIA > Permanent Account Number Card hae PRNPS6634F ATA / Name TANVI SHARMA frat a1 ATH / Father's Name : JWALA PRASAD SHARMA : 31082022 wen ht ...
+[2026-02-11 15:51:47] [TYPE] Document identified as PAN via OCR keywords.
+[2026-02-11 15:51:47] --- SUCCESS: fake pan 2.png in 19.60s ---
+[2026-02-11 15:52:42] --- START ANALYSIS v1.3: org pan 2.jpeg ---
+[2026-02-11 15:52:42] Original image size: (1069, 656)
+[2026-02-11 15:52:42] [OK] Image size (1069, 656) is optimal for OCR, no resize needed
+[2026-02-11 15:52:42] Starting Pass 1: YOLO Detection for cropping
+[2026-02-11 15:52:44] Finalizing crop area: [812.0293579101562, 428.44970703125, 1014.629150390625, 614.5355224609375]
+[2026-02-11 15:52:44] Saved cropped image for analysis: uploads\crop_aec00e37-6d85-4f15-959a-98d3bfc60faa.jpeg
+[2026-02-11 15:52:44] Starting task: metadata
+[2026-02-11 15:52:44] Starting task: logos
+[2026-02-11 15:52:44] Starting task: ela
+[2026-02-11 15:52:44] Starting task: ocr
+[2026-02-11 15:52:44] Finished task: metadata in 0.04s
+[2026-02-11 15:52:44] Finished task: logos in 0.04s
+[2026-02-11 15:52:45] Finished task: ela in 1.17s
+[2026-02-11 15:52:55] Finished task: ocr in 11.72s
+[2026-02-11 15:52:55] OCR extracted 143 characters with 52.2% confidence (medium quality)
+[2026-02-11 15:52:55] OCR text preview: a ~| Explore (Si | Greedy Pool: Explore =~. ale ~-! (6; (Si ~~~ (6: oe C2 ea (S CZ .- ie Be OO ee eS oa ~| an ad ae ~~ tx — a e . ! = ~ : - G |...
+[2026-02-11 15:52:55] --- SUCCESS: org pan 2.jpeg in 12.98s ---
+[2026-02-11 15:53:47] --- START ANALYSIS v1.3: org pan.jpg ---
+[2026-02-11 15:53:47] Original image size: (735, 464)
+[2026-02-11 15:53:47] [UP] UPSCALED small image from (735, 464) to (800, 505) for better OCR
+[2026-02-11 15:53:48] Starting Pass 1: YOLO Detection for cropping
+[2026-02-11 15:53:50] Finalizing crop area: [3.339996337890625, 0.38181304931640625, 794.7271728515625, 490.63482666015625]
+[2026-02-11 15:53:50] Document takes up 96.0% of image. Skipping crop to avoid clipping.
+[2026-02-11 15:53:50] Starting task: metadata
+[2026-02-11 15:53:50] Starting task: logos
+[2026-02-11 15:53:50] Starting task: ela
+[2026-02-11 15:53:50] Starting task: ocr
+[2026-02-11 15:53:50] Finished task: metadata in 0.02s
+[2026-02-11 15:53:50] Finished task: logos in 0.03s
+[2026-02-11 15:53:51] Finished task: ela in 1.34s
+[2026-02-11 15:54:17] Finished task: ocr in 27.04s
+[2026-02-11 15:54:17] OCR extracted 1739 characters with 82.9% confidence (high quality)
+[2026-02-11 15:54:17] OCR text preview: GOVT. OF INDIA eardt ten dea at Permanent Account Number Card NILPSSO66N | Greedy Pool: 23=—Sti—‘<i‘i‘_O:—:::::::::C RettnonentAcconnt #/Father'sName BLAKBANGSINGH IGOVEORINDIA, “LAKHANSINGH _agscggra...
+[2026-02-11 15:54:17] [TYPE] Document identified as PAN via OCR keywords.
+[2026-02-11 15:54:17] --- SUCCESS: org pan.jpg in 29.13s ---
+[2026-02-11 15:56:18] --- START ANALYSIS v1.3: Original pan 2.jpeg ---
+[2026-02-11 15:56:18] Original image size: (1017, 644)
+[2026-02-11 15:56:18] [OK] Image size (1017, 644) is optimal for OCR, no resize needed
+[2026-02-11 15:56:18] Starting Pass 1: YOLO Detection for cropping
+[2026-02-11 15:56:19] Finalizing crop area: [39.843387603759766, 192.00389099121094, 211.763916015625, 350.79351806640625]
+[2026-02-11 15:56:19] Saved cropped image for analysis: uploads\crop_06c7dd6b-ca66-414b-afdc-247b379b6ca1.jpeg
+[2026-02-11 15:56:19] Starting task: metadata
+[2026-02-11 15:56:19] Starting task: logos
+[2026-02-11 15:56:19] Starting task: ela
+[2026-02-11 15:56:19] Starting task: ocr
+[2026-02-11 15:56:19] Finished task: metadata in 0.02s
+[2026-02-11 15:56:19] Finished task: logos in 0.01s
+[2026-02-11 15:56:21] Finished task: ela in 1.17s
+[2026-02-11 15:56:32] Finished task: ocr in 12.36s
+[2026-02-11 15:56:32] OCR extracted 106 characters with 59.7% confidence (medium quality)
+[2026-02-11 15:56:32] OCR text preview: ZITO / Nam, | Greedy Pool: ZWTo Nam, aWTo ZITO Name fal ear ato eRe eee sae see oe ra Ee ee Ne SU an a / i...
+[2026-02-11 15:56:32] --- SUCCESS: Original pan 2.jpeg in 13.88s ---
+[2026-02-11 15:57:33] --- START ANALYSIS v1.3: Original pan 3.jpeg ---
+[2026-02-11 15:57:33] Original image size: (1066, 663)
+[2026-02-11 15:57:33] [OK] Image size (1066, 663) is optimal for OCR, no resize needed
+[2026-02-11 15:57:33] Starting Pass 1: YOLO Detection for cropping
+[2026-02-11 15:57:33] Finalizing crop area: [5.8034586906433105, 0.0, 1063.7266845703125, 653.3267822265625]
+[2026-02-11 15:57:33] Document takes up 97.8% of image. Skipping crop to avoid clipping.
+[2026-02-11 15:57:33] Starting task: metadata
+[2026-02-11 15:57:33] Starting task: logos
+[2026-02-11 15:57:33] Starting task: ela
+[2026-02-11 15:57:33] Starting task: ocr
+[2026-02-11 15:57:33] Finished task: metadata in 0.02s
+[2026-02-11 15:57:33] Finished task: logos in 0.01s
+[2026-02-11 15:57:34] Finished task: ela in 0.94s
+[2026-02-11 15:58:04] Finished task: ocr in 31.20s
+[2026-02-11 15:58:04] OCR extracted 2155 characters with 64.6% confidence (medium quality)
+[2026-02-11 15:58:04] OCR text preview: Ye a an. INCOME TAX DEPARTMENT GOVT. OF INDIA : Taree CET ASAT HIS Permanent Account Number Card DAZPG5597N aTa/ ie PRAGYA KUMAR faat aT ATA/ Father's Name VIRANDER KUMAR a ite 7 a cl : a FEMA] Signat...
+[2026-02-11 15:58:04] [TYPE] Document identified as PAN via OCR keywords.
+[2026-02-11 15:58:04] --- SUCCESS: Original pan 3.jpeg in 31.71s ---
+[2026-02-11 16:03:05] --- START ANALYSIS v1.3: Fake Pan 1.jpeg ---
+[2026-02-11 16:03:05] Original image size: (1200, 749)
+[2026-02-11 16:03:05] [OK] Image size (1200, 749) is optimal for OCR, no resize needed
+[2026-02-11 16:03:05] Starting Pass 1: YOLO Detection for cropping
+[2026-02-11 16:03:05] YOLO found no documents. Attempting CV2 contour detection fallback...
+[2026-02-11 16:03:05] Starting task: metadata
+[2026-02-11 16:03:05] Starting task: logos
+[2026-02-11 16:03:05] Starting task: ela
+[2026-02-11 16:03:06] Starting task: ocr
+[2026-02-11 16:03:06] Finished task: metadata in 0.18s
+[2026-02-11 16:03:06] Finished task: logos in 0.18s
+[2026-02-11 16:03:07] Finished task: ela in 1.09s
+[2026-02-11 16:03:32] Finished task: ocr in 26.64s
+[2026-02-11 16:03:32] OCR extracted 1369 characters with 80.0% confidence (high quality)
+[2026-02-11 16:03:32] OCR text preview: GOVT. OF INDIA INCOME TAX DEPARTMENT PRITHWISH SHIL DWH RAJESH KUMAR 01/01/1991 Permanent Account Number ERVPS3631H Pirtergh Shik Signature 19022018 | Greedy Pool: TAXDEPARTMENT Pritlengh, 01/01/1991 ...
+[2026-02-11 16:03:32] [TYPE] Document identified as PAN via OCR keywords.
+[2026-02-11 16:03:32] --- SUCCESS: Fake Pan 1.jpeg in 27.48s ---
+[2026-02-11 16:04:18] --- START ANALYSIS v1.3: Original pan 1.jpeg ---
+[2026-02-11 16:04:18] Original image size: (1069, 656)
+[2026-02-11 16:04:18] [OK] Image size (1069, 656) is optimal for OCR, no resize needed
+[2026-02-11 16:04:18] Starting Pass 1: YOLO Detection for cropping
+[2026-02-11 16:04:19] Finalizing crop area: [812.0293579101562, 428.44970703125, 1014.629150390625, 614.5355224609375]
+[2026-02-11 16:04:19] Saved cropped image for analysis: uploads\crop_124e558e-59d8-452c-b812-293c6734296f.jpeg
+[2026-02-11 16:04:19] Starting task: metadata
+[2026-02-11 16:04:19] Starting task: logos
+[2026-02-11 16:04:19] Starting task: ela
+[2026-02-11 16:04:19] Starting task: ocr
+[2026-02-11 16:04:19] Finished task: metadata in 0.05s
+[2026-02-11 16:04:19] Finished task: logos in 0.06s
+[2026-02-11 16:04:21] Finished task: ela in 1.54s
+[2026-02-11 16:04:31] Finished task: ocr in 12.22s
+[2026-02-11 16:04:31] OCR extracted 143 characters with 52.2% confidence (medium quality)
+[2026-02-11 16:04:31] OCR text preview: a ~| Explore (Si | Greedy Pool: Explore =~. ale ~-! (6; (Si ~~~ (6: oe C2 ea (S CZ .- ie Be OO ee eS oa ~| an ad ae ~~ tx — a e . ! = ~ : - G |...
+[2026-02-11 16:04:31] --- SUCCESS: Original pan 1.jpeg in 12.92s ---
+[2026-02-11 16:06:59] --- START ANALYSIS v1.3: adhi pan.jpeg ---
+[2026-02-11 16:06:59] Original image size: (1373, 877)
+[2026-02-11 16:06:59] [OK] Image size (1373, 877) is optimal for OCR, no resize needed
+[2026-02-11 16:06:59] Starting Pass 1: YOLO Detection for cropping
+[2026-02-11 16:06:59] Finalizing crop area: [54.45204544067383, 223.73745727539062, 302.7078552246094, 468.4613952636719]
+[2026-02-11 16:06:59] Saved cropped image for analysis: uploads\crop_b51b0a76-3126-45a2-a2f3-77ea757a1cf6.jpeg
+[2026-02-11 16:06:59] Starting task: metadata
+[2026-02-11 16:06:59] Starting task: logos
+[2026-02-11 16:06:59] Starting task: ela
+[2026-02-11 16:06:59] Starting task: ocr
+[2026-02-11 16:06:59] Finished task: metadata in 0.02s
+[2026-02-11 16:06:59] Finished task: logos in 0.03s
+[2026-02-11 16:07:00] Finished task: ela in 1.24s
+[2026-02-11 16:07:10] Finished task: ocr in 10.71s
+[2026-02-11 16:07:10] OCR extracted 251 characters with 21.8% confidence (low quality)
+[2026-02-11 16:07:10] OCR text preview: nese be "9 KG | Greedy Pool: “eager Rees? Seay Stee poNt nese lees rete Name Bae aes AEA its fe’ eae =r) Bee ies one vet aoe oe —— ea KG +g ye gp as eg “y ~~ be na ee et ne a4 Pe fs "9 oo me kh ae SY ...
+[2026-02-11 16:07:10] --- SUCCESS: adhi pan.jpeg in 11.28s ---
+[2026-02-11 16:11:19] --- START ANALYSIS v1.3: Fake pan card.webp ---
+[2026-02-11 16:11:19] Original image size: (1200, 738)
+[2026-02-11 16:11:19] [OK] Image size (1200, 738) is optimal for OCR, no resize needed
+[2026-02-11 16:11:19] Starting Pass 1: YOLO Detection for cropping
+[2026-02-11 16:11:20] Finalizing crop area: [894.2980346679688, 464.87945556640625, 1137.1441650390625, 712.1693725585938]
+[2026-02-11 16:11:20] Saved cropped image for analysis: uploads\crop_a811c74b-cee9-43cd-9838-0f954ec90766.webp
+[2026-02-11 16:11:20] Starting task: metadata
+[2026-02-11 16:11:20] Starting task: logos
+[2026-02-11 16:11:20] Starting task: ela
+[2026-02-11 16:11:20] Starting task: ocr
+[2026-02-11 16:11:20] Finished task: metadata in 0.01s
+[2026-02-11 16:11:20] Finished task: logos in 0.01s
+[2026-02-11 16:11:22] Finished task: ela in 1.38s
+[2026-02-11 16:11:32] Finished task: ocr in 11.62s
+[2026-02-11 16:11:32] OCR extracted 76 characters with 57.0% confidence (medium quality)
+[2026-02-11 16:11:32] OCR text preview: fa] | Greedy Pool: bal fal fa] ig) i! eN Qi a, ye ES co [J Po él ae fl 2 _ =...
+[2026-02-11 16:11:32] --- SUCCESS: Fake pan card.webp in 12.83s ---
+[2026-02-11 16:11:51] --- START ANALYSIS v1.3: Fake pan 2.png ---
+[2026-02-11 16:11:51] Original image size: (431, 252)
+[2026-02-11 16:11:52] [UP] UPSCALED small image from (431, 252) to (800, 467) for better OCR
+[2026-02-11 16:11:52] Starting Pass 1: YOLO Detection for cropping
+[2026-02-11 16:11:53] Finalizing crop area: [6.01043701171875, 0.0, 796.4227294921875, 452.10052490234375]
+[2026-02-11 16:11:53] Document takes up 95.6% of image. Skipping crop to avoid clipping.
+[2026-02-11 16:11:53] Starting task: metadata
+[2026-02-11 16:11:53] Starting task: logos
+[2026-02-11 16:11:53] Starting task: ela
+[2026-02-11 16:11:53] Starting task: ocr
+[2026-02-11 16:11:53] Finished task: metadata in 0.03s
+[2026-02-11 16:11:53] Finished task: logos in 0.04s
+[2026-02-11 16:11:54] Finished task: ela in 0.62s
+[2026-02-11 16:12:13] Finished task: ocr in 19.70s
+[2026-02-11 16:12:13] OCR extracted 1638 characters with 67.9% confidence (medium quality)
+[2026-02-11 16:12:13] OCR text preview: SsTaez tears Ra wer INCOME TAX DEPARTMENT Sei GOVT. OF INDIA > Permanent Account Number Card hae PRNPS6634F ATA / Name TANVI SHARMA frat a1 ATH / Father's Name : JWALA PRASAD SHARMA : 31082022 wen ht ...
+[2026-02-11 16:12:13] [TYPE] Document identified as PAN via OCR keywords.
+[2026-02-11 16:12:13] --- SUCCESS: Fake pan 2.png in 21.21s ---
+[2026-02-11 16:17:11] --- START ANALYSIS v1.3: WhatsApp Image 2026-02-11 at 16.16.37.jpeg ---
+[2026-02-11 16:17:11] Original image size: (1280, 853)
+[2026-02-11 16:17:11] [OK] Image size (1280, 853) is optimal for OCR, no resize needed
+[2026-02-11 16:17:11] Starting Pass 1: YOLO Detection for cropping
+[2026-02-11 16:17:11] Finalizing crop area: [942.14404296875, 508.3809814453125, 1124.420654296875, 784.1387939453125]
+[2026-02-11 16:17:11] Saved cropped image for analysis: uploads\crop_db04979d-6450-4bb1-bcd2-f0076e1d0115.jpeg
+[2026-02-11 16:17:11] Starting task: metadata
+[2026-02-11 16:17:11] Starting task: logos
+[2026-02-11 16:17:11] Starting task: ela
+[2026-02-11 16:17:11] Starting task: ocr
+[2026-02-11 16:17:11] Finished task: metadata in 0.01s
+[2026-02-11 16:17:11] Finished task: logos in 0.01s
+[2026-02-11 16:17:12] Finished task: ela in 0.80s
+[2026-02-11 16:17:24] Finished task: ocr in 12.43s
+[2026-02-11 16:17:24] OCR extracted 146 characters with 53.0% confidence (medium quality)
+[2026-02-11 16:17:24] OCR text preview: - | Greedy Pool: aaitinn inate}; sapee, waitin ation eatin orion waits sain fais tha ("J mak es wy al he Mi il ee ed él me ~m ae a . A = i - ‘ ? |...
+[2026-02-11 16:17:24] --- SUCCESS: WhatsApp Image 2026-02-11 at 16.16.37.jpeg in 12.93s ---

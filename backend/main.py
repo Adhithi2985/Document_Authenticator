@@ -36,4 +36,4 @@ app.add_middleware(
 
 @app.get("/")
 def read_root():
-    return {"message": "AL Authenticator API is running."}
+    return {"status": "running", "version": "v1.2-deep-scan", "time": "10:45"}

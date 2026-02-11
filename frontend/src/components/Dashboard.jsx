@@ -33,7 +33,8 @@ export default function Dashboard() {
             setResult(response.data);
         } catch (error) {
             console.error("Upload failed", error);
-            alert("Analysis failed. Ensure backend is running.");
+            const errorMsg = error.response?.data?.detail || error.message;
+            alert(`Analysis failed: ${errorMsg}`);
         } finally {
             setLoading(false);
         }
@@ -71,9 +72,45 @@ export default function Dashboard() {
 
             {result && (
                 <div className="grid grid-cols-1 lg:grid-cols-3 gap-6 animate-in fade-in slide-in-from-bottom-8 duration-700">
-
                     {/* Main Visualization Area (2/3 width) */}
                     <div className="lg:col-span-2 space-y-6">
+                        {/* Status Hero Card */}
+                        <div className={`p-8 rounded-3xl flex flex-col items-center justify-center text-center transition-all shadow-2xl relative overflow-hidden
+                            ${result.status === 'REAL' ? 'bg-gradient-to-br from-green-500/20 to-emerald-600/20 border border-green-500/30' :
+                                result.status === 'FAKE' ? 'bg-gradient-to-br from-red-500/20 to-rose-600/20 border border-red-500/30' :
+                                    'bg-gradient-to-br from-orange-500/20 to-amber-600/20 border border-orange-500/30'}`}>
+
+                            <div className="absolute top-0 right-0 p-4 opacity-10">
+                                {result.status === 'REAL' ? <CheckCircle size={160} /> : result.status === 'FAKE' ? <AlertTriangle size={160} /> : <Activity size={160} />}
+                            </div>
+
+                            <motion.div
+                                initial={{ scale: 0.5, opacity: 0 }}
+                                animate={{ scale: 1, opacity: 1 }}
+                                className={`w-20 h-20 rounded-full flex items-center justify-center mb-4 shadow-xl
+                                    ${result.status === 'REAL' ? 'bg-green-500' : result.status === 'FAKE' ? 'bg-red-500' : 'bg-orange-500'}`}>
+                                {result.status === 'REAL' ? <CheckCircle size={40} className="text-white" /> : result.status === 'FAKE' ? <AlertTriangle size={40} className="text-white" /> : <Activity size={40} className="text-white" />}
+                            </motion.div>
+
+                            <h1 className="text-5xl font-black tracking-tight mb-2">
+                                {result.status}
+                            </h1>
+
+                            <div className="flex items-center gap-4 mt-2">
+                                <div className="text-center">
+                                    <span className="text-xs uppercase font-bold text-gray-400 block mb-1 tracking-widest">Trust Score</span>
+                                    <span className={`text-4xl font-black ${result.confidence_score > 80 ? 'text-green-400' : result.confidence_score < 40 ? 'text-red-400' : 'text-orange-400'}`}>
+                                        {Math.floor(result.confidence_score)}%
+                                    </span>
+                                </div>
+                                <div className="w-px h-10 bg-white/10" />
+                                <div className="text-center">
+                                    <span className="text-xs uppercase font-bold text-gray-400 block mb-1 tracking-widest">Type</span>
+                                    <span className="text-2xl font-bold text-white uppercase">{result.document_type}</span>
+                                </div>
+                            </div>
+                        </div>
+
                         {/* Image Viewer Card */}
                         <div className="glass-panel rounded-2xl p-6 relative min-h-[500px] flex items-center justify-center bg-black/40">
                             {activeTab === 'visual' && (
@@ -84,9 +121,6 @@ export default function Dashboard() {
                                         className="max-h-[600px] rounded object-contain"
                                         onLoad={(e) => {
                                             const img = e.target;
-                                            // Store scaling factors in a data attribute or state
-                                            // Ideally we use state, but for a quick render update we can force a re-render or just use inline logic if valid
-                                            // Let's use a robust approach with state
                                             setImgDimensions({
                                                 width: img.clientWidth,
                                                 height: img.clientHeight,
@@ -95,51 +129,7 @@ export default function Dashboard() {
                                             });
                                         }}
                                     />
-                                    {/* Bounding Boxes for Visual Detections */}
-                                    {imgDimensions.width > 0 && result.detections?.map((box, i) => {
-                                        if (!box.bbox || box.bbox.length < 4) return null;
-                                        const scaleX = imgDimensions.width / imgDimensions.naturalWidth;
-                                        const scaleY = imgDimensions.height / imgDimensions.naturalHeight;
-                                        return (
-                                            <div
-                                                key={`det-${i}`}
-                                                className="absolute border-2 border-primary bg-primary/10"
-                                                style={{
-                                                    left: box.bbox[0] * scaleX,
-                                                    top: box.bbox[1] * scaleY,
-                                                    width: (box.bbox[2] - box.bbox[0]) * scaleX,
-                                                    height: (box.bbox[3] - box.bbox[1]) * scaleY
-                                                }}
-                                            >
-                                                <span className="absolute -top-6 left-0 bg-primary text-white text-[10px] px-1.5 py-0.5 rounded whitespace-nowrap z-10">
-                                                    {box.name} ({Math.round(box.confidence * 100)}%)
-                                                </span>
-                                            </div>
-                                        );
-                                    })}
-
-                                    {/* Bounding Boxes for Mistakes (Typos/Logical) */}
-                                    {imgDimensions.width > 0 && result.mistakes?.map((mistake, i) => {
-                                        if (!mistake.bbox || mistake.bbox.length < 4) return null;
-                                        const scaleX = imgDimensions.width / imgDimensions.naturalWidth;
-                                        const scaleY = imgDimensions.height / imgDimensions.naturalHeight;
-                                        return (
-                                            <div
-                                                key={`mistake-${i}`}
-                                                className="absolute border-2 border-red-500 bg-red-500/10"
-                                                style={{
-                                                    left: mistake.bbox[0] * scaleX,
-                                                    top: mistake.bbox[1] * scaleY,
-                                                    width: (mistake.bbox[2] - mistake.bbox[0]) * scaleX,
-                                                    height: (mistake.bbox[3] - mistake.bbox[1]) * scaleY
-                                                }}
-                                            >
-                                                <span className="absolute -bottom-6 left-0 bg-red-500 text-white text-[10px] px-1.5 py-0.5 rounded whitespace-nowrap z-10 font-bold">
-                                                    MISTAKE: {mistake.found}
-                                                </span>
-                                            </div>
-                                        );
-                                    })}
+                                    {/* Bounding boxes removed for cleaner display */}
                                 </div>
                             )}
 
@@ -175,7 +165,7 @@ export default function Dashboard() {
                                     key={tab.id}
                                     onClick={() => setActiveTab(tab.id)}
                                     className={`flex items-center gap-2 px-6 py-3 rounded-xl font-medium transition-all
-                            ${activeTab === tab.id
+                                        ${activeTab === tab.id
                                             ? 'bg-primary text-white shadow-lg shadow-primary/25 scale-105'
                                             : 'bg-white/5 text-gray-400 hover:bg-white/10'}`}
                                 >
@@ -189,100 +179,92 @@ export default function Dashboard() {
                     {/* Analysis Sidebar (1/3 width) */}
                     <div className="space-y-6">
                         <div className="glass-panel p-6 rounded-2xl h-fit">
-                            <div className="flex items-center justify-between mb-4">
-                                <h3 className="text-xl font-semibold">Analysis Report</h3>
-                                <div className={`px-3 py-1 rounded-full text-sm font-bold flex items-center gap-1
-                        ${result.confidence_score > 85 ? 'bg-green-500/20 text-green-400' : 'bg-red-500/20 text-red-400'}`}>
-                                    {result.confidence_score > 85 ? <CheckCircle size={14} /> : <AlertTriangle size={14} />}
-                                    {Math.floor(result.confidence_score)}% Trust Score
-                                </div>
-                            </div>
+                            <h3 className="text-xl font-bold mb-6 flex items-center gap-2">
+                                <Activity size={20} className="text-primary" />
+                                Deep Analysis Results
+                            </h3>
 
-                            {/* Document Type Header */}
-                            <div className="mb-6 p-4 bg-primary/10 border border-primary/20 rounded-xl">
-                                <span className="text-xs font-bold text-primary uppercase tracking-tighter">Detected Category</span>
-                                <h2 className="text-2xl font-bold text-white">{result.document_type || "General Document"}</h2>
-                                <p className="text-sm text-gray-400 mt-1">Entity: <span className="text-gray-200 font-medium">{result.semantic_report?.primary_entity || "N/A"}</span></p>
-                            </div>
-
-                            <div className="space-y-6">
-                                {/* ML Detections Summary */}
+                            <div className="space-y-8">
+                                {/* Verified Structural Elements */}
                                 <div>
-                                    <h4 className="text-xs font-semibold text-gray-500 uppercase tracking-widest mb-3">Visual Elements Detected</h4>
-                                    {result.detections?.length > 0 ? (
-                                        <div className="flex flex-wrap gap-2">
-                                            {result.detections.map((d, i) => (
-                                                <span key={i} className="px-3 py-1 bg-white/5 border border-white/10 rounded-full text-xs text-gray-300">
-                                                    {d.name}
-                                                </span>
-                                            ))}
-                                        </div>
-                                    ) : (
-                                        <div className="text-sm text-gray-500 italic">No objects detected.</div>
-                                    )}
-                                </div>
-
-                                {/* Mistakes & Corrections Table */}
-                                <div>
-                                    <h4 className="text-xs font-semibold text-red-400 uppercase tracking-widest mb-3">Mistakes & Corrections</h4>
-                                    {result.mistakes && result.mistakes.length > 0 ? (
-                                        <div className="space-y-3">
-                                            {result.mistakes.map((mistake, i) => (
-                                                <div key={i} className={`p-3 rounded-xl border ${mistake.severity === 'critical' ? 'bg-red-500/10 border-red-500/20' : 'bg-orange-500/10 border-orange-500/20'}`}>
-                                                    <div className="flex justify-between items-start mb-2">
-                                                        <span className="text-[10px] font-bold uppercase tracking-tight text-gray-400">{mistake.field}</span>
-                                                        <span className={`text-[10px] px-1.5 py-0.5 rounded font-bold uppercase ${mistake.severity === 'critical' ? 'bg-red-500 text-white' : 'bg-orange-500 text-white'}`}>
-                                                            {mistake.severity}
-                                                        </span>
-                                                    </div>
-
-                                                    <div className="flex flex-col gap-1.5">
-                                                        <div className="flex items-center gap-2">
-                                                            <span className="text-xs text-gray-500 w-16">Found:</span>
-                                                            <span className="text-sm text-red-400 font-medium bg-red-400/10 px-2 py-0.5 rounded truncate">{mistake.found}</span>
-                                                        </div>
-                                                        <div className="flex items-center gap-2">
-                                                            <span className="text-xs text-gray-500 w-16">Expected:</span>
-                                                            <span className="text-sm text-green-400 font-bold bg-green-400/10 px-2 py-0.5 rounded truncate">{mistake.expected}</span>
-                                                        </div>
-                                                    </div>
-
-                                                    {mistake.reason && (
-                                                        <p className="mt-2 text-[11px] text-gray-400 leading-relaxed italic">
-                                                            {mistake.reason}
-                                                        </p>
-                                                    )}
+                                    <h4 className="text-[10px] font-bold text-gray-500 uppercase tracking-widest mb-3">Verified Structural Elements</h4>
+                                    <div className="flex flex-wrap gap-2">
+                                        {['signature', 'photo', 'qr_code'].map(elem => {
+                                            const isDetected = result.detections?.some(d => d.name === elem);
+                                            return (
+                                                <div key={elem} className={`flex items-center gap-1.5 px-3 py-1.5 rounded-full border text-[10px] font-black uppercase tracking-tighter transition-all
+                                                    ${isDetected ? 'bg-green-500/10 border-green-500/20 text-green-400' : 'bg-red-500/10 border-red-500/20 text-red-400 opacity-50'}`}>
+                                                    {isDetected ? <CheckCircle size={10} /> : <AlertTriangle size={10} />}
+                                                    {elem.replace('_', ' ')}
                                                 </div>
-                                            ))}
-                                        </div>
-                                    ) : (
-                                        <div className="flex items-center gap-2 p-3 bg-green-500/10 border border-green-500/20 rounded-xl">
-                                            <CheckCircle size={16} className="text-green-400" />
-                                            <span className="text-sm text-green-400">No mistakes detected.</span>
-                                        </div>
-                                    )}
+                                            );
+                                        })}
+                                    </div>
                                 </div>
 
-                                {/* Semantic Flags */}
+                                {/* Enhanced Analysis Logs (Primary Output) */}
                                 <div>
-                                    <h4 className="text-xs font-semibold text-gray-500 uppercase tracking-widest mb-3">Verification Logs</h4>
+                                    <h4 className="text-[10px] font-bold text-gray-500 uppercase tracking-widest mb-4">Verification Evidence Logs</h4>
                                     {result.semantic_report?.flags?.length > 0 ? (
-                                        <div className="space-y-1.5">
-                                            {result.semantic_report.flags.map((flag, i) => (
-                                                <div key={i} className="flex gap-2 text-[11px] text-gray-400 items-start">
-                                                    <div className={`w-1 h-1 rounded-full mt-1.5 shrink-0 ${flag.includes('✓') ? 'bg-green-500' : flag.includes('✗') ? 'bg-red-500' : 'bg-primary'}`} />
-                                                    {flag}
-                                                </div>
-                                            ))}
+                                        <div className="space-y-3">
+                                            {result.semantic_report.flags.map((flag, i) => {
+                                                const isSuccess = flag.includes('✓');
+                                                const isFailure = flag.includes('✗');
+                                                const isWarning = flag.includes('⚠');
+
+                                                return (
+                                                    <div key={i} className={`flex gap-3 p-3 rounded-xl border transition-all
+                                                        ${isSuccess ? 'bg-green-500/5 border-green-500/10 text-green-400' :
+                                                            isFailure ? 'bg-red-500/5 border-red-500/10 text-red-400' :
+                                                                isWarning ? 'bg-orange-500/5 border-orange-500/10 text-orange-400' :
+                                                                    'bg-primary/5 border-primary/10 text-gray-300'}`}>
+                                                        <div className={`w-1.5 h-1.5 rounded-full mt-1.5 shrink-0 
+                                                            ${isSuccess ? 'bg-green-500' : isFailure ? 'bg-red-500' : isWarning ? 'bg-orange-500' : 'bg-primary'}`} />
+                                                        <span className="text-xs font-medium leading-relaxed">{flag}</span>
+                                                    </div>
+                                                );
+                                            })}
                                         </div>
                                     ) : (
                                         <div className="text-sm text-gray-500 italic">No logs available.</div>
                                     )}
                                 </div>
+
+                                {/* Hidden Details / Technical Evidence */}
+                                <details className="group">
+                                    <summary className="text-xs font-bold text-primary cursor-pointer hover:underline list-none flex items-center gap-2">
+                                        <div className="w-1.5 h-1.5 bg-primary rounded-full group-open:rotate-180 transition-transform" />
+                                        {result.mistakes?.length || 0} Technical Discrepancies Detected
+                                    </summary>
+                                    <div className="mt-4 space-y-4 animate-in slide-in-from-top-2">
+                                        {result.mistakes?.map((mistake, i) => (
+                                            <div key={i} className={`p-4 rounded-xl border ${mistake.severity === 'critical' ? 'bg-red-500/10 border-red-500/20' : 'bg-orange-500/10 border-orange-500/20'}`}>
+                                                <div className="flex justify-between items-start mb-2">
+                                                    <span className="text-[9px] font-black uppercase text-gray-400">{mistake.field}</span>
+                                                </div>
+                                                <div className="space-y-1">
+                                                    <div className="text-xs">
+                                                        <span className="text-gray-500">Found:</span> <span className="text-red-400 font-bold">{mistake.found}</span>
+                                                    </div>
+                                                    <div className="text-xs">
+                                                        <span className="text-gray-500">Goal:</span> <span className="text-green-400 font-bold">{mistake.expected}</span>
+                                                    </div>
+                                                </div>
+                                                <p className="mt-2 text-[10px] text-gray-400 leading-normal">{mistake.reason}</p>
+                                            </div>
+                                        ))}
+                                    </div>
+                                </details>
+
+                                <button
+                                    onClick={() => { setFile(null); setResult(null); }}
+                                    className="w-full py-4 bg-white/5 hover:bg-white/10 border border-white/10 rounded-2xl text-sm font-bold transition-all mt-6"
+                                >
+                                    New Analysis
+                                </button>
                             </div>
                         </div>
                     </div>
-
                 </div>
             )}
         </div>

@@ -1,7 +1,0 @@
-{
-    "doc_type": "invoice",
-    "boilerplate": [
-        "INVOICE From: Gamble Inc To: Brian West No: INV-7676 LOT $98.00 WORKER $27.00 INVESTMENT $438.00 CHANCE $233.00 YET $488.00 Johnny Oconnor"
-    ],
-    "full_ocr_sample": "INVOICE From: Gamble Inc To: Brian West No: INV-7676 LOT $98.00 WORKER $27.00 INVESTMENT $438.00 CHANCE $233.00 YET $488.00 Johnny Oconnor"
-}
